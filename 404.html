@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>未找到 · 史记</title>
+<meta name="description" content="《史记》全本精注全译，原文与译文对照阅读。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%239b3a2a'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23fbf7ee' font-family='serif'%3E史%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/shiji/style.css?v=9a28cc28e9.3d1746cc6d">
+<script>
+  (function(){
+    try {
+      var t = localStorage.getItem('sj-theme');
+      if (t === 'night') document.documentElement.classList.add('night');
+      var fs = localStorage.getItem('sj-font');
+      if (fs) document.documentElement.style.setProperty('--reader-scale', fs);
+      if (localStorage.getItem('sj-trans') === 'off') document.documentElement.classList.add('no-trans');
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body data-page="404">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="打开目录" hidden>
+      <span class="menu-lines"></span>
+    </button>
+    <a class="brand" href="/shiji/">史记<span class="brand-sub">精注全译</span></a>
+    <nav class="topnav">
+      <a href="/shiji/">首页</a>
+      <a href="/shiji/toc">目录</a>
+      <form class="search-mini" action="/shiji/search" method="get" role="search">
+        <input type="search" name="q" placeholder="检索原文或译文" aria-label="检索">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <button class="icon-btn" id="trans-btn" type="button" title="显示或隐藏译文">译</button>
+      <button class="icon-btn" id="font-dec" type="button" title="减小字号">A−</button>
+      <button class="icon-btn" id="font-inc" type="button" title="增大字号">A+</button>
+      <button class="icon-btn" id="theme-btn" type="button" title="切换日间/夜间">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main class="page"><section class="notfound"><h1>此页不在书中</h1><p><a class="btn primary" href="/shiji/">回到首页</a></p></section></main>
+<footer class="site-foot">
+  <p>《史记》· 司马迁 · 精注全译</p>
+  <p class="foot-dim">原文以墨色排印，译文以小字附于每段之下，注释可展开查阅。</p>
+</footer>
+<script src="/shiji/app.js?v=9a28cc28e9.3d1746cc6d"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>循吏列传第五十九 · 史记</title>
+<meta name="description" content="《史记》全本精注全译，原文与译文对照阅读。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%239b3a2a'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23fbf7ee' font-family='serif'%3E史%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/shiji/style.css?v=9a28cc28e9.3d1746cc6d">
+<script>
+  (function(){
+    try {
+      var t = localStorage.getItem('sj-theme');
+      if (t === 'night') document.documentElement.classList.add('night');
+      var fs = localStorage.getItem('sj-font');
+      if (fs) document.documentElement.style.setProperty('--reader-scale', fs);
+      if (localStorage.getItem('sj-trans') === 'off') document.documentElement.classList.add('no-trans');
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body data-page="read">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="打开目录">
+      <span class="menu-lines"></span>
+    </button>
+    <a class="brand" href="/shiji/">史记<span class="brand-sub">精注全译</span></a>
+    <nav class="topnav">
+      <a href="/shiji/">首页</a>
+      <a href="/shiji/toc">目录</a>
+      <form class="search-mini" action="/shiji/search" method="get" role="search">
+        <input type="search" name="q" placeholder="检索原文或译文" aria-label="检索">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <button class="icon-btn" id="trans-btn" type="button" title="显示或隐藏译文">译</button>
+      <button class="icon-btn" id="font-dec" type="button" title="减小字号">A−</button>
+      <button class="icon-btn" id="font-inc" type="button" title="增大字号">A+</button>
+      <button class="icon-btn" id="theme-btn" type="button" title="切换日间/夜间">◐</button>
+    </nav>
+  </div>
+</header>
+<aside class="drawer" id="drawer" aria-label="目录">
+    <div class="drawer-head">
+      <a class="drawer-title" href="/shiji/">史记</a>
+      <button class="icon-btn" id="drawer-close" type="button" aria-label="关闭目录">✕</button>
+    </div>
+    <div class="drawer-body">
+      <section class="toc-volume" data-ord="0">
+        <h3>导言</h3>
+        <ol>
+          <li><a href="/shiji/read/0/"><span class="toc-num"></span><span class="toc-name">司马迁的生平和著作</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="1">
+        <h3>史记（第一册）</h3>
+        <ol>
+          <li><a href="/shiji/read/1/"><span class="toc-num">第一卷</span><span class="toc-name">五帝本纪第一</span></a></li><li><a href="/shiji/read/2/"><span class="toc-num">第二卷</span><span class="toc-name">夏本纪第二</span></a></li><li><a href="/shiji/read/3/"><span class="toc-num">第三卷</span><span class="toc-name">殷本纪第三</span></a></li><li><a href="/shiji/read/4/"><span class="toc-num">第四卷</span><span class="toc-name">周本纪第四</span></a></li><li><a href="/shiji/read/5/"><span class="toc-num">第五卷</span><span class="toc-name">秦本纪第五</span></a></li><li><a href="/shiji/read/6/"><span class="toc-num">第六卷</span><span class="toc-name">秦始皇本纪第六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="2">
+        <h3>史记（第二册）</h3>
+        <ol>
+          <li><a href="/shiji/read/7/"><span class="toc-num">第七卷</span><span class="toc-name">项羽本纪第七</span></a></li><li><a href="/shiji/read/8/"><span class="toc-num">第八卷</span><span class="toc-name">高祖本纪第八</span></a></li><li><a href="/shiji/read/9/"><span class="toc-num">第九卷</span><span class="toc-name">吕太后本纪第九</span></a></li><li><a href="/shiji/read/10/"><span class="toc-num">第十卷</span><span class="toc-name">孝文本纪第十</span></a></li><li><a href="/shiji/read/11/"><span class="toc-num">第十一卷</span><span class="toc-name">孝景本纪第十一</span></a></li><li><a href="/shiji/read/12/"><span class="toc-num">第十二卷</span><span class="toc-name">孝武本纪第十二</span></a></li><li><a href="/shiji/read/13/"><span class="toc-num">第十三卷</span><span class="toc-name">吴太伯世家第一</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="3">
+        <h3>史记（第三册）</h3>
+        <ol>
+          <li><a href="/shiji/read/14/"><span class="toc-num">第十四卷</span><span class="toc-name">齐太公世家第二</span></a></li><li><a href="/shiji/read/15/"><span class="toc-num">第十五卷</span><span class="toc-name">鲁周公世家第三</span></a></li><li><a href="/shiji/read/16/"><span class="toc-num">第十六卷</span><span class="toc-name">燕召公世家第四</span></a></li><li><a href="/shiji/read/17/"><span class="toc-num">第十七卷</span><span class="toc-name">管蔡世家第五</span></a></li><li><a href="/shiji/read/18/"><span class="toc-num">第十八卷</span><span class="toc-name">陈杞世家第六</span></a></li><li><a href="/shiji/read/19/"><span class="toc-num">第十九卷</span><span class="toc-name">卫康叔世家第七</span></a></li><li><a href="/shiji/read/20/"><span class="toc-num">第二十卷</span><span class="toc-name">宋微子世家第八</span></a></li><li><a href="/shiji/read/21/"><span class="toc-num">第二十一卷</span><span class="toc-name">晋世家第九</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="4">
+        <h3>史记（第四册）</h3>
+        <ol>
+          <li><a href="/shiji/read/22/"><span class="toc-num">第二十二卷</span><span class="toc-name">楚世家第十</span></a></li><li><a href="/shiji/read/23/"><span class="toc-num">第二十三卷</span><span class="toc-name">越王句践世家第十一</span></a></li><li><a href="/shiji/read/24/"><span class="toc-num">第二十四卷</span><span class="toc-name">郑世家第十二</span></a></li><li><a href="/shiji/read/25/"><span class="toc-num">第二十五卷</span><span class="toc-name">赵世家第十三</span></a></li><li><a href="/shiji/read/26/"><span class="toc-num">第二十六卷</span><span class="toc-name">魏世家第十四</span></a></li><li><a href="/shiji/read/27/"><span class="toc-num">第二十七卷</span><span class="toc-name">韩世家第十五</span></a></li><li><a href="/shiji/read/28/"><span class="toc-num">第二十八卷</span><span class="toc-name">田敬仲完世家第十六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="5">
+        <h3>史记（第五册）</h3>
+        <ol>
+          <li><a href="/shiji/read/29/"><span class="toc-num">第二十九卷</span><span class="toc-name">孔子世家第十七</span></a></li><li><a href="/shiji/read/30/"><span class="toc-num">第三十卷</span><span class="toc-name">陈涉世家第十八</span></a></li><li><a href="/shiji/read/31/"><span class="toc-num">第三十一卷</span><span class="toc-name">外戚世家第十九</span></a></li><li><a href="/shiji/read/32/"><span class="toc-num">第三十二卷</span><span class="toc-name">楚元王世家第二十</span></a></li><li><a href="/shiji/read/33/"><span class="toc-num">第三十三卷</span><span class="toc-name">荆燕世家第二十一</span></a></li><li><a href="/shiji/read/34/"><span class="toc-num">第三十四卷</span><span class="toc-name">齐悼惠王世家第二十二</span></a></li><li><a href="/shiji/read/35/"><span class="toc-num">第三十五卷</span><span class="toc-name">萧相国世家第二十三</span></a></li><li><a href="/shiji/read/36/"><span class="toc-num">第三十六卷</span><span class="toc-name">曹相国世家第二十四</span></a></li><li><a href="/shiji/read/37/"><span class="toc-num">第三十七卷</span><span class="toc-name">留侯世家第二十五</span></a></li><li><a href="/shiji/read/38/"><span class="toc-num">第三十八卷</span><span class="toc-name">陈丞相世家第二十六</span></a></li><li><a href="/shiji/read/39/"><span class="toc-num">第三十九卷</span><span class="toc-name">绛侯周勃世家第二十七</span></a></li><li><a href="/shiji/read/40/"><span class="toc-num">第四十卷</span><span class="toc-name">梁孝王世家第二十八</span></a></li><li><a href="/shiji/read/41/"><span class="toc-num">第四十一卷</span><span class="toc-name">五宗世家第二十九</span></a></li><li><a href="/shiji/read/42/"><span class="toc-num">第四十二卷</span><span class="toc-name">三王世家第三十</span></a></li><li><a href="/shiji/read/43/"><span class="toc-num">第四十三卷</span><span class="toc-name">伯夷列传第一</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="6">
+        <h3>史记（第六册）</h3>
+        <ol>
+          <li><a href="/shiji/read/44/"><span class="toc-num">第四十四卷</span><span class="toc-name">管晏列传第二</span></a></li><li><a href="/shiji/read/45/"><span class="toc-num">第四十五卷</span><span class="toc-name">老子韩非列传第三</span></a></li><li><a href="/shiji/read/46/"><span class="toc-num">第四十六卷</span><span class="toc-name">司马穰苴列传第四</span></a></li><li><a href="/shiji/read/47/"><span class="toc-num">第四十七卷</span><span class="toc-name">孙子吴起列传第五</span></a></li><li><a href="/shiji/read/48/"><span class="toc-num">第四十八卷</span><span class="toc-name">伍子胥列传第六</span></a></li><li><a href="/shiji/read/49/"><span class="toc-num">第四十九卷</span><span class="toc-name">仲尼弟子列传第七</span></a></li><li><a href="/shiji/read/50/"><span class="toc-num">第五十卷</span><span class="toc-name">商君列传第八</span></a></li><li><a href="/shiji/read/51/"><span class="toc-num">第五十一卷</span><span class="toc-name">苏秦列传第九</span></a></li><li><a href="/shiji/read/52/"><span class="toc-num">第五十二卷</span><span class="toc-name">张仪列传第十</span></a></li><li><a href="/shiji/read/53/"><span class="toc-num">第五十三卷</span><span class="toc-name">樗里子甘茂列传第十一</span></a></li><li><a href="/shiji/read/54/"><span class="toc-num">第五十四卷</span><span class="toc-name">穰侯列传第十二</span></a></li><li><a href="/shiji/read/55/"><span class="toc-num">第五十五卷</span><span class="toc-name">白起王翦列传第十三</span></a></li><li><a href="/shiji/read/56/"><span class="toc-num">第五十六卷</span><span class="toc-name">孟子荀卿列传第十四</span></a></li><li><a href="/shiji/read/57/"><span class="toc-num">第五十七卷</span><span class="toc-name">孟尝君列传第十五</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="7">
+        <h3>史记（第七册）</h3>
+        <ol>
+          <li><a href="/shiji/read/58/"><span class="toc-num">第五十八卷</span><span class="toc-name">平原君虞卿列传第十六</span></a></li><li><a href="/shiji/read/59/"><span class="toc-num">第五十九卷</span><span class="toc-name">魏公子列传第十七</span></a></li><li><a href="/shiji/read/60/"><span class="toc-num">第六十卷</span><span class="toc-name">春申君列传第十八</span></a></li><li><a href="/shiji/read/61/"><span class="toc-num">第六十一卷</span><span class="toc-name">范雎蔡泽列传第十九</span></a></li><li><a href="/shiji/read/62/"><span class="toc-num">第六十二卷</span><span class="toc-name">乐毅列传第二十</span></a></li><li><a href="/shiji/read/63/"><span class="toc-num">第六十三卷</span><span class="toc-name">廉颇蔺相如列传第二十一</span></a></li><li><a href="/shiji/read/64/"><span class="toc-num">第六十四卷</span><span class="toc-name">田单列传第二十二</span></a></li><li><a href="/shiji/read/65/"><span class="toc-num">第六十五卷</span><span class="toc-name">鲁仲连邹阳列传第二十三</span></a></li><li><a href="/shiji/read/66/"><span class="toc-num">第六十六卷</span><span class="toc-name">屈原贾生列传第二十四</span></a></li><li><a href="/shiji/read/67/"><span class="toc-num">第六十七卷</span><span class="toc-name">吕不韦列传第二十五</span></a></li><li><a href="/shiji/read/68/"><span class="toc-num">第六十八卷</span><span class="toc-name">刺客列传第二十六</span></a></li><li><a href="/shiji/read/69/"><span class="toc-num">第六十九卷</span><span class="toc-name">李斯列传第二十七</span></a></li><li><a href="/shiji/read/70/"><span class="toc-num">第七十卷</span><span class="toc-name">蒙恬列传第二十八</span></a></li><li><a href="/shiji/read/71/"><span class="toc-num">第七十一卷</span><span class="toc-name">张耳陈馀列传第二十九</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="8">
+        <h3>史记（第八册）</h3>
+        <ol>
+          <li><a href="/shiji/read/72/"><span class="toc-num">第七十二卷</span><span class="toc-name">魏豹彭越列传第三十</span></a></li><li><a href="/shiji/read/73/"><span class="toc-num">第七十三卷</span><span class="toc-name">黥布列传第三十一</span></a></li><li><a href="/shiji/read/74/"><span class="toc-num">第七十四卷</span><span class="toc-name">淮阴侯列传第三十二</span></a></li><li><a href="/shiji/read/75/"><span class="toc-num">第七十五卷</span><span class="toc-name">韩信卢绾列传第三十三</span></a></li><li><a href="/shiji/read/76/"><span class="toc-num">第七十六卷</span><span class="toc-name">田儋列传第三十四</span></a></li><li><a href="/shiji/read/77/"><span class="toc-num">第七十七卷</span><span class="toc-name">樊郦滕灌列传第三十五</span></a></li><li><a href="/shiji/read/78/"><span class="toc-num">第七十八卷</span><span class="toc-name">张丞相列传第三十六</span></a></li><li><a href="/shiji/read/79/"><span class="toc-num">第七十九卷</span><span class="toc-name">郦生陆贾列传第三十七</span></a></li><li><a href="/shiji/read/80/"><span class="toc-num">第八十卷</span><span class="toc-name">傅靳蒯成列传第三十八</span></a></li><li><a href="/shiji/read/81/"><span class="toc-num">第八十一卷</span><span class="toc-name">刘敬叔孙通列传第三十九</span></a></li><li><a href="/shiji/read/82/"><span class="toc-num">第八十二卷</span><span class="toc-name">季布栾布列传第四十</span></a></li><li><a href="/shiji/read/83/"><span class="toc-num">第八十三卷</span><span class="toc-name">袁盎晁错列传第四十一</span></a></li><li><a href="/shiji/read/84/"><span class="toc-num">第八十四卷</span><span class="toc-name">张释之冯唐列传第四十二</span></a></li><li><a href="/shiji/read/85/"><span class="toc-num">第八十五卷</span><span class="toc-name">万石张叔列传第四十三</span></a></li><li><a href="/shiji/read/86/"><span class="toc-num">第八十六卷</span><span class="toc-name">田叔列传第四十四</span></a></li><li><a href="/shiji/read/87/"><span class="toc-num">第八十七卷</span><span class="toc-name">扁鹊仓公列传第四十五</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="9">
+        <h3>史记（第九册）</h3>
+        <ol>
+          <li><a href="/shiji/read/88/"><span class="toc-num">第八十八卷</span><span class="toc-name">吴王濞列传第四十六</span></a></li><li><a href="/shiji/read/89/"><span class="toc-num">第八十九卷</span><span class="toc-name">魏其武安侯列传第四十七</span></a></li><li><a href="/shiji/read/90/"><span class="toc-num">第九十卷</span><span class="toc-name">韩长孺列传第四十八</span></a></li><li><a href="/shiji/read/91/"><span class="toc-num">第九十一卷</span><span class="toc-name">李将军列传第四十九</span></a></li><li><a href="/shiji/read/92/"><span class="toc-num">第九十二卷</span><span class="toc-name">匈奴列传第五十</span></a></li><li><a href="/shiji/read/93/"><span class="toc-num">第九十三卷</span><span class="toc-name">卫将军骠骑列传第五十一</span></a></li><li><a href="/shiji/read/94/"><span class="toc-num">第九十四卷</span><span class="toc-name">平津侯主父列传第五十二</span></a></li><li><a href="/shiji/read/95/"><span class="toc-num">第九十五卷</span><span class="toc-name">南越列传第五十三</span></a></li><li><a href="/shiji/read/96/"><span class="toc-num">第九十六卷</span><span class="toc-name">东越列传第五十四</span></a></li><li><a href="/shiji/read/97/"><span class="toc-num">第九十七卷</span><span class="toc-name">朝鲜列传第五十五</span></a></li><li><a href="/shiji/read/98/"><span class="toc-num">第九十八卷</span><span class="toc-name">西南夷列传第五十六</span></a></li>
+        </ol>
+      </section><section class="toc-volume open" data-ord="10">
+        <h3>史记（第十册）</h3>
+        <ol>
+          <li><a href="/shiji/read/99/"><span class="toc-num">第九十九卷</span><span class="toc-name">司马相如列传第五十七</span></a></li><li><a href="/shiji/read/100/"><span class="toc-num">第一百卷</span><span class="toc-name">淮南衡山列传第五十八</span></a></li><li class="current"><a href="/shiji/read/101/"><span class="toc-num">第一百零一卷</span><span class="toc-name">循吏列传第五十九</span></a></li><li><a href="/shiji/read/102/"><span class="toc-num">第一百零二卷</span><span class="toc-name">汲郑列传第六十</span></a></li><li><a href="/shiji/read/103/"><span class="toc-num">第一百零三卷</span><span class="toc-name">儒林列传第六十一</span></a></li><li><a href="/shiji/read/104/"><span class="toc-num">第一百零四卷</span><span class="toc-name">酷吏列传第六十二</span></a></li><li><a href="/shiji/read/105/"><span class="toc-num">第一百零五卷</span><span class="toc-name">大宛列传第六十三</span></a></li><li><a href="/shiji/read/106/"><span class="toc-num">第一百零六卷</span><span class="toc-name">游侠列传第六十四</span></a></li><li><a href="/shiji/read/107/"><span class="toc-num">第一百零七卷</span><span class="toc-name">佞幸列传第六十五</span></a></li><li><a href="/shiji/read/108/"><span class="toc-num">第一百零八卷</span><span class="toc-name">滑稽列传第六十六</span></a></li><li><a href="/shiji/read/109/"><span class="toc-num">第一百零九卷</span><span class="toc-name">日者列传第六十七</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="11">
+        <h3>史记（第十一册）</h3>
+        <ol>
+          <li><a href="/shiji/read/110/"><span class="toc-num">第一百一十卷</span><span class="toc-name">龟策列传第六十八</span></a></li><li><a href="/shiji/read/111/"><span class="toc-num">第一百一十一卷</span><span class="toc-name">货殖列传第六十九</span></a></li><li><a href="/shiji/read/112/"><span class="toc-num">第一百一十二卷</span><span class="toc-name">太史公自序第七十</span></a></li><li><a href="/shiji/read/113/"><span class="toc-num">第一百一十三卷</span><span class="toc-name">礼书第一</span></a></li><li><a href="/shiji/read/114/"><span class="toc-num">第一百一十四卷</span><span class="toc-name">乐书第二</span></a></li><li><a href="/shiji/read/115/"><span class="toc-num">第一百一十五卷</span><span class="toc-name">律书第三</span></a></li><li><a href="/shiji/read/116/"><span class="toc-num">第一百一十六卷</span><span class="toc-name">历书第四</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="12">
+        <h3>史记（第十二册）</h3>
+        <ol>
+          <li><a href="/shiji/read/117/"><span class="toc-num">第一百一十七卷</span><span class="toc-name">天官书第五</span></a></li><li><a href="/shiji/read/118/"><span class="toc-num">第一百一十八卷</span><span class="toc-name">封禅书第六</span></a></li><li><a href="/shiji/read/119/"><span class="toc-num">第一百一十九卷</span><span class="toc-name">河渠书第七</span></a></li><li><a href="/shiji/read/120/"><span class="toc-num">第一百二十卷</span><span class="toc-name">平准书第八</span></a></li><li><a href="/shiji/read/121/"><span class="toc-num">第一百二十一卷</span><span class="toc-name">报任安书</span></a></li><li><a href="/shiji/read/122/"><span class="toc-num">第一百二十二卷</span><span class="toc-name">三代世表第一（表略）</span></a></li><li><a href="/shiji/read/123/"><span class="toc-num">第一百二十三卷</span><span class="toc-name">十二诸侯年表第二（表略）</span></a></li><li><a href="/shiji/read/124/"><span class="toc-num">第一百二十四卷</span><span class="toc-name">六国年表第三（表略）</span></a></li><li><a href="/shiji/read/125/"><span class="toc-num">第一百二十五卷</span><span class="toc-name">秦楚之际月表第四（表略）</span></a></li><li><a href="/shiji/read/126/"><span class="toc-num">第一百二十六卷</span><span class="toc-name">汉兴以来诸侯年表第五（表略）</span></a></li><li><a href="/shiji/read/127/"><span class="toc-num">第一百二十七卷</span><span class="toc-name">高祖功臣侯者年表第六（表略）</span></a></li><li><a href="/shiji/read/128/"><span class="toc-num">第一百二十八卷</span><span class="toc-name">惠景间侯者年表第七（表略）</span></a></li><li><a href="/shiji/read/129/"><span class="toc-num">第一百二十九卷</span><span class="toc-name">建元以来侯者年表第八（表略）</span></a></li><li><a href="/shiji/read/130/"><span class="toc-num">第一百三十卷</span><span class="toc-name">建元以来王子侯者年表第九（表略）</span></a></li><li><a href="/shiji/read/131/"><span class="toc-num">第一百三十一卷</span><span class="toc-name">汉兴以来将相名臣年表第十（表略）</span></a></li>
+        </ol>
+      </section>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+<main class="page"><article class="chapter" data-ord="101">
+  <header class="chapter-head">
+    <p class="chapter-kicker"><a href="/shiji/toc">史记（第十册）</a> · 第一百零一卷</p>
+    <h1>循吏列传第五十九</h1>
+    <p class="chapter-sub">原文 · 译文对照 · 约 4 千字</p>
+  </header>
+  <section class="chapter-intro"><p>这篇类传记叙了春秋战国时期五位贤良官吏的事迹。五人中，四位国相一位法官，都是居高权重的社稷之臣。其中，孙叔敖与子产，仁厚爱民，善施教化，以政宽得人和，国泰而民安；公仪休、石奢、李离，皆清廉自正，严守法纪，当公私利益发生尖锐冲突时，甚至甘愿以身殉法，维护君主和纲纪的尊严。作者以缅怀与崇敬的心情写出他们的政绩和道德风范，意在阐明一个为政治国的根本道理：“奉职循理，亦可以为治，何必威严哉？”而这也正道出了作者倾心向往的理想的吏治蓝图。</p><p>文字简净，是本传极显著的特色。其篇幅之短，在全书与《佞幸列传》同居首位，仅一千二百字左右。其写人多止三事，少则一例，取材与表述皆至为简要，却是精当有力，给人留下了过目难忘的印象。</p><p>本篇在取材上剪裁的幅度是很大的，除孙叔敖事略为完整外，叙其余四人皆一鳞半爪，精简之至。作者采用很少的文字把一件典型事例细致写出，使之妥帖传神，对主题思想依然有很强的表现力。正是这种写法，使本篇在表现类传的特性方面成为很有代表性的作品。</p></section>
+  <section class="chapter-body">
+    <div class="para" id="p1">
+  <p class="orig">太史公曰：法令所以导民也，刑罚所以禁奸<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>也。文武<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>不备，良民惧然身修者，官未曾乱也。奉职循理<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，亦可以为治，何必威严哉？</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>太史公说：“法令用以引导民众向善，刑罚用以阻止民众作恶。文法与刑律不完备时，善良的百姓依然心存戒惧地自我约束修身，是因为居官者行为端正不曾违乱纲纪。只要官吏奉公尽职按原则行事，就可以用它做榜样治理好天下，为什么非用严刑峻法不可呢？”</p></div>
+  <details class="notes" id="p1-notes"><summary>注 3</summary><ol><li data-n="1" id="p1-n1"><span class="note-n">[1]</span>奸：邪恶诈伪之事。</li><li data-n="2" id="p1-n2"><span class="note-n">[2]</span>文武：本义指文治（礼乐教化）和武功，这里指行政法规和刑罚。</li><li data-n="3" id="p1-n3"><span class="note-n">[3]</span>循理：依照原则行事。</li></ol></details>
+</div>
+<div class="para" id="p2">
+  <p class="orig">孙叔敖者，楚之处士<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>也。虞丘相进之于楚庄王，以自代也。三月为楚相，施教导民，上下和合<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>，世俗盛美<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>，政缓禁止<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>，吏无奸邪，盗贼不起。秋冬则劝民山采，春夏以水<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>，各得其所便，民皆乐其生。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>孙叔敖是楚国的隐者。国相虞丘把他举荐给楚庄王，想让他接替自己职务。孙叔敖为官三月就升任国相，他施政教民，使得官民之间和睦同心，风俗十分淳美。他执政宽缓不苛却有禁必止，官吏不做邪恶伪诈之事，民间也无盗贼发生。秋冬两季，他鼓励人们进山采伐林木。春夏时，便借上涨的河水把木材运出山外。百姓各有便利的谋生之路，都生活得很安乐。</p></div>
+  <details class="notes" id="p2-notes"><summary>注 5</summary><ol><li data-n="4" id="p2-n4"><span class="note-n">[4]</span>处士：隐居不仕的人。</li><li data-n="5" id="p2-n5"><span class="note-n">[5]</span>和合：和睦同心。</li><li data-n="6" id="p2-n6"><span class="note-n">[6]</span>盛美：非常美好。盛，盛大，引申为程度深。</li><li data-n="7" id="p2-n7"><span class="note-n">[7]</span>禁止：有禁则止，听从命令的意思。</li><li data-n="8" id="p2-n8"><span class="note-n">[8]</span>春夏以水：一本作“春夏以水下”，意为春夏时节借河水上涨使采伐的林木顺流而下运出去。</li></ol></details>
+</div>
+<div class="para" id="p3">
+  <p class="orig">庄王以为币轻，更<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>以小为大，百姓不便，皆去其业。市令言之相曰：“市乱，民莫安其处<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>，次行<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>不定。”相曰：“如此几何顷<sup class="fn" data-n="12" role="button" tabindex="0" aria-label="查看第 12 条注释" title="查看注释">[12]</sup>乎？”市令曰：“三月顷。”相曰：“罢，吾今令之复<sup class="fn" data-n="13" role="button" tabindex="0" aria-label="查看第 13 条注释" title="查看注释">[13]</sup>矣。”后五日，朝，相言之王曰：“前日更币，以为轻。今市令来言曰‘市乱，民莫安其处，次行之不定’。臣请遂令复如故。”王许之，下令三日而市复如故。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>庄王认为楚国原有的钱币太轻，就下令把小钱改铸为大钱，百姓用起来很不方便，纷纷放弃了自己的本业。管理市场的长官向国相孙叔敖报告说：“市场乱了，老百姓无人安心在那里做买卖，秩序很不稳定。”孙叔敖问：“这种情况有多久了？”市令回答：“已经有三个月。”孙叔敖说：“不必多言，我现在就设法让市场恢复原状。”五天后，他上朝向庄王劝谏说：“先前更改钱币，是认为旧币太轻了。现在，市令来报告说‘市场混乱，百姓无人安心在那里谋生，秩序很不稳定’。我请求立即下令恢复旧币制。”庄王同意了，颁布命令才三天，市场就恢复了原貌。</p></div>
+  <details class="notes" id="p3-notes"><summary>注 5</summary><ol><li data-n="9" id="p3-n9"><span class="note-n">[9]</span>更：更改。</li><li data-n="10" id="p3-n10"><span class="note-n">[10]</span>莫安其处：无人安心于在市中经营本业。处，位置。</li><li data-n="11" id="p3-n11"><span class="note-n">[11]</span>次行：次序。</li><li data-n="12" id="p3-n12"><span class="note-n">[12]</span>几何顷：有多久。顷，时间短，此泛指时间。</li><li data-n="13" id="p3-n13"><span class="note-n">[13]</span>复：恢复。</li></ol></details>
+</div>
+<div class="para" id="p4">
+  <p class="orig">楚民俗好庳车<sup class="fn" data-n="14" role="button" tabindex="0" aria-label="查看第 14 条注释" title="查看注释">[14]</sup>，王以为庳车不便马，欲下令使高之。相曰：“令数下，民不知所从，不可。王必欲高车，臣请教闾里<sup class="fn" data-n="15" role="button" tabindex="0" aria-label="查看第 15 条注释" title="查看注释">[15]</sup>使高其梱。乘车者皆君子，君子不能数下车。”王许之。居半岁，民悉自高其车。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>楚国的民俗是爱坐矮车，楚王认为矮车不便于驾马，想下令把矮车改高。国相孙叔敖说：“政令屡出，使百姓无所适从，这不好。如果您一定想把车改高，臣请求让乡里人家加高门槛。乘车人都是有身份的君子，他们不能为过门槛频繁下车，自然就会把车的底座造高了。”楚王答应了他的请求。过了半年，上行下效，老百姓都自动把坐的车子造高了。</p></div>
+  <details class="notes" id="p4-notes"><summary>注 2</summary><ol><li data-n="14" id="p4-n14"><span class="note-n">[14]</span>庳车：矮车，车的底座低。</li><li data-n="15" id="p4-n15"><span class="note-n">[15]</span>闾里：乡里，古代居民组织。先秦时以二十五家为里，一万二千五百户为乡。</li></ol></details>
+</div>
+<div class="para" id="p5">
+  <p class="orig">此不教而民从其化<sup class="fn" data-n="16" role="button" tabindex="0" aria-label="查看第 16 条注释" title="查看注释">[16]</sup>，近者视而效之，远者四面望而法之。故三得相而不喜，知其材自得之地；三去相而不悔，知非己之罪也。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>这就是孙叔敖不用下令管束百姓就自然顺从了他的教化，身边的人亲眼看到他的言行便仿效他，离得远的人观望四周人们的变化也跟着效法他。所以，孙叔敖三次荣居相位并不沾沾自喜，他明白这是自己凭借才干获得的；三次离开相位也并无悔恨，因为他知道自己没有过错。</p></div>
+  <details class="notes" id="p5-notes"><summary>注 1</summary><ol><li data-n="16" id="p5-n16"><span class="note-n">[16]</span>不教：此指不用行政法令管束。从其化：顺从他的教化。</li></ol></details>
+</div>
+<div class="para" id="p6">
+  <p class="orig">子产者，郑之列大夫<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>也。郑昭君之时，以所爱徐挚为相，国乱，上下不亲，父子不和。大宫子期言之君，以子产为相<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。为相一年，竖子不戏狎<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，斑白不提挈<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>，僮子不犁畔<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>。二年，市不豫贾<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>。三年，门不夜关，道不拾遗。四年，田器<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>不归。五年，士无尺籍<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>，丧期不令而治<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>。治郑二十六年而死，丁壮号哭，老人儿啼，曰：“子产去我死乎！民将安归？”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>子产是郑国的大夫。郑昭君在位时，曾任用自己宠信的徐挚做国相，国政昏乱，官民不亲和，父子不和睦。大宫子期把这些情况告诉郑昭君，昭君就改任子产为国相。子产执政一年，浪荡子不再轻浮嬉戏，老年人不必手提负重，儿童也不用下田耕种。两年之后，市场上买卖公平，不预定高价了。三年过去，人们夜不闭户，路不拾遗。四年后，农民收工不必把农具带回家，五年后，男子无须服兵役，遇有丧事则自觉敬执丧葬之礼。子产治理郑国二十六年就去世了，青壮年痛哭失声，老人像孩童一样哭泣，说：“子产离开我们死去了啊，老百姓将来依靠谁！”</p></div>
+  <details class="notes" id="p6-notes"><summary>注 9</summary><ol><li data-n="1" id="p6-n1"><span class="note-n">[1]</span>列大夫：居大夫之列。</li><li data-n="2" id="p6-n2"><span class="note-n">[2]</span>按：此段所言与《郑世家》内容有出入。《郑世家》记子产是郑成功的小儿子，曾先后事简公、定公、声公，并无任郑昭君国相的记载。</li><li data-n="3" id="p6-n3"><span class="note-n">[3]</span>竖子：鄙贱他人的称呼，犹“小子”。此指游手好闲者和浪荡子。戏狎：轻浮嬉戏。</li><li data-n="4" id="p6-n4"><span class="note-n">[4]</span>斑白：鬓发花白，此借指老人。提挈：提着东西。挈，提。</li><li data-n="5" id="p6-n5"><span class="note-n">[5]</span>僮子：儿童。犁畔：在田边耕种，指干农活。</li><li data-n="6" id="p6-n6"><span class="note-n">[6]</span>不豫贾：不预先抬高物价，到交易时买卖双方公平议价。豫，通“预”。贾，通“价”。</li><li data-n="7" id="p6-n7"><span class="note-n">[7]</span>田器：种田的农具。</li><li data-n="8" id="p6-n8"><span class="note-n">[8]</span>无尺籍：没有战功。汉制，把杀敌斩首的功劳记录在一尺长的竹板上，称“尺籍”。此句是说男子不必再当兵出征。</li><li data-n="9" id="p6-n9"><span class="note-n">[9]</span>治：此指办丧事。</li></ol></details>
+</div>
+<div class="para" id="p7">
+  <p class="orig">公仪休者，鲁博士也。以高弟<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>为鲁相。奉法循理。无所变更，百官自正。使食禄者不得与下民争利，受大者不得取小<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>公仪休是鲁国的博士。由于才学优异做了鲁国国相。他遵奉法度，按原则行事，丝毫不改变规制，因此百官的品行自然端正。他命令为官者不许和百姓争夺利益，做大官的不许占小便宜。</p></div>
+  <details class="notes" id="p7-notes"><summary>注 2</summary><ol><li data-n="1" id="p7-n1"><span class="note-n">[1]</span>高弟：指才优而学业品第高。</li><li data-n="2" id="p7-n2"><span class="note-n">[2]</span>受大者：领取俸禄多的人，指官位高的人。取小：占小便宜。</li></ol></details>
+</div>
+<div class="para" id="p8">
+  <p class="orig">客有遗相鱼者，相不受。客曰：“闻君嗜<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>鱼，遗<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>君鱼，何故不受也？”相曰：“以嗜鱼，故不受也。今为相，能自给鱼；今受鱼而免<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>，谁复给我鱼者？吾故不受也。”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>有位客人给国相公仪休送鱼上门，他不肯收纳。客人说：“听说您极爱吃鱼才送鱼来，为什么不接受呢？”公仪休回答说：“正因为很爱吃鱼，才不能接受啊。现在我做国相，自己还买得起鱼吃；如果因为今天收下你的鱼而被免官，今后谁还肯给我送鱼？所以，我决不能收下。”</p></div>
+  <details class="notes" id="p8-notes"><summary>注 3</summary><ol><li data-n="3" id="p8-n3"><span class="note-n">[3]</span>嗜：极为喜好。</li><li data-n="4" id="p8-n4"><span class="note-n">[4]</span>遗：赠送。</li><li data-n="5" id="p8-n5"><span class="note-n">[5]</span>免：免官。</li></ol></details>
+</div>
+<div class="para" id="p9">
+  <p class="orig">食茹<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>而美，拔其园葵<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>而弃之。见其家织布好，而疾出其家妇<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>，燔<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>其机，云：“欲令农士工女安所雠<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>其货乎？”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>公仪休吃了蔬菜感觉味道很好，就把自家园中的冬葵菜都拔下来扔掉。他看见自家织的布好，就立刻把妻子逐出家门，还烧毁了织机。他说：“难道要让农民和织妇无处卖掉他们生产的货物吗？”</p></div>
+  <details class="notes" id="p9-notes"><summary>注 5</summary><ol><li data-n="6" id="p9-n6"><span class="note-n">[6]</span>茹：蔬菜的总称。</li><li data-n="7" id="p9-n7"><span class="note-n">[7]</span>园葵：菜园中的冬葵菜。</li><li data-n="8" id="p9-n8"><span class="note-n">[8]</span>家妇：妻子。</li><li data-n="9" id="p9-n9"><span class="note-n">[9]</span>燔：烧。</li><li data-n="10" id="p9-n10"><span class="note-n">[10]</span>工女：此指织妇。雠：出售。</li></ol></details>
+</div>
+<div class="para" id="p10">
+  <p class="orig">石奢者，楚昭王相也。坚直廉正，无所阿避<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>。行县，道有杀人者，相追之，乃其父也。纵其父而还自系<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>焉。使人言之王曰：“杀人者，臣之父也。夫以父立政<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，不孝也；废法纵罪，非忠也；臣罪当死。”王曰：“追而不及，不当伏罪，子其治事矣。”石奢曰：“不私<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>其父，非孝子也；不奉主法，非忠臣也。王赦其罪，上惠也；伏诛而死，臣职也。”遂不受令，自刎而死。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>石奢是楚昭王的国相，他为人刚强正直廉洁公正，既不阿谀逢迎，也不胆小避事。一次出行属县，恰逢途中有凶手杀人，他追捕凶犯，竟是自己的父亲。他放走父亲，归来便把自己囚禁起来。他派人告诉昭王说：“杀人凶犯，是为臣的父亲。若以惩治父亲来树立政绩，这是不孝；若废弃法度纵容犯罪，又是不忠。因此，我该当死罪。”昭王说：“你追捕凶犯而没抓获，不该论罪伏法，你还是去治理国事吧。”石奢说：“不偏袒自己父亲，不是孝子；不遵守王法，不是忠臣。您赦免我的罪责，是主上的恩惠；服刑而死，则是为臣的职责。”于是，石奢不听从楚王的命令，刎颈而死。</p></div>
+  <details class="notes" id="p10-notes"><summary>注 4</summary><ol><li data-n="1" id="p10-n1"><span class="note-n">[1]</span>阿避：阿谀和逃避。</li><li data-n="2" id="p10-n2"><span class="note-n">[2]</span>系：囚禁。</li><li data-n="3" id="p10-n3"><span class="note-n">[3]</span>立政：树立政绩。</li><li data-n="4" id="p10-n4"><span class="note-n">[4]</span>私：偏袒。</li></ol></details>
+</div>
+<div class="para" id="p11">
+  <p class="orig">李离者，晋文公之理<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>也。过听杀人<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>，自拘当<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>死。文公曰：“官有贵贱，罚有轻重。下吏有过，非子之罪也。”李离曰：“臣居官为长<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>，不与吏让位；受禄为多，不与下分利。今过听杀人，傅<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>其罪下吏，非所闻也。”辞不受令。文公曰：“子则自以为有罪，寡人亦有罪邪？”李离曰：“理有法，失刑则刑<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>，失死则死<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>。公以臣能听微决疑<sup class="fn" data-n="12" role="button" tabindex="0" aria-label="查看第 12 条注释" title="查看注释">[12]</sup>，故使为理。今过听杀人，罪当死。”遂不受令，伏剑<sup class="fn" data-n="13" role="button" tabindex="0" aria-label="查看第 13 条注释" title="查看注释">[13]</sup>而死。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>李离是晋文公的法官。他听察案情有误而枉杀人命，发觉后就把自己拘禁起来判以死罪。文公说：“官职贵贱不一，刑罚也轻重有别。这是你手下官吏有过失，不是你的罪责。”李离说：“臣担当的官职是长官，不曾把高位让给下属；我领取的官俸很多，也不曾把好处分给他们。如今，我听察案情有误而枉杀人命，却要把罪责推诿于下级，这种道理我没有听过。”他拒绝接受文公的命令。文公说：“你认定自己有罪，那么我也有罪吗？”李离说：“法官断案有法规，错判刑就要亲自受刑，错杀人就要以死偿命。您因为臣能听察细微隐情事理，决断疑难案件，才让我做法官。现在，我听察案情有误而枉杀人命，应该判处死罪。”于是，不接受晋文公的赦令，伏剑自刎而死。</p></div>
+  <details class="notes" id="p11-notes"><summary>注 9</summary><ol><li data-n="5" id="p11-n5"><span class="note-n">[5]</span>理：法官。</li><li data-n="6" id="p11-n6"><span class="note-n">[6]</span>过听杀人：听察案情有过失而错杀人命。</li><li data-n="7" id="p11-n7"><span class="note-n">[7]</span>当：判罪。</li><li data-n="8" id="p11-n8"><span class="note-n">[8]</span>居官为长：担任的官职是长官。长，首长。</li><li data-n="9" id="p11-n9"><span class="note-n">[9]</span>傅：附着，此指把罪责推到别人身上。</li><li data-n="10" id="p11-n10"><span class="note-n">[10]</span>失刑则刑：错定刑罚就自己受刑。</li><li data-n="11" id="p11-n11"><span class="note-n">[11]</span>失死则死：错判死罪就自己以死偿命。</li><li data-n="12" id="p11-n12"><span class="note-n">[12]</span>听微决疑：听察细微的隐情事理，决断疑难的案件。</li><li data-n="13" id="p11-n13"><span class="note-n">[13]</span>伏剑：用剑自杀。伏，受到惩罚的意思。</li></ol></details>
+</div>
+<div class="para" id="p12">
+  <p class="orig">太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号哭。公仪子见好布而家妇逐。石奢纵父而死，楚昭名立。李离过杀而伏剑，晋文以正国法。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>太史公说：“孙叔敖口出一言，郢都的市场秩序得以恢复。子产病逝，郑国百姓失声痛哭。公仪休看到妻子织出的布好就把她赶出家门。石奢放走父亲而自杀顶罪，使楚昭王树立了美名。李离错判杀人罪而伏剑身亡，帮助晋文公整肃了国法。”</p></div>
+  
+</div>
+  </section>
+  <footer class="chapter-foot">
+    <div class="pager">
+      <a class="pager-link prev" href="/shiji/read/100/"><span>上一篇</span><b>淮南衡山列传第五十八</b></a>
+      <a class="pager-link next" href="/shiji/read/102/"><span>下一篇</span><b>汲郑列传第六十</b></a>
+    </div>
+    <a class="back-toc" href="/shiji/toc">返回全书目录</a>
+  </footer>
+</article></main>
+<footer class="site-foot">
+  <p>《史记》· 司马迁 · 精注全译</p>
+  <p class="foot-dim">原文以墨色排印，译文以小字附于每段之下，注释可展开查阅。</p>
+</footer>
+<script src="/shiji/app.js?v=9a28cc28e9.3d1746cc6d"></script>
+</body>
+</html>

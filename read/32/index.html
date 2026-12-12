@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>楚元王世家第二十 · 史记</title>
+<meta name="description" content="《史记》全本精注全译，原文与译文对照阅读。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%239b3a2a'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23fbf7ee' font-family='serif'%3E史%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/shiji/style.css?v=9a28cc28e9.3d1746cc6d">
+<script>
+  (function(){
+    try {
+      var t = localStorage.getItem('sj-theme');
+      if (t === 'night') document.documentElement.classList.add('night');
+      var fs = localStorage.getItem('sj-font');
+      if (fs) document.documentElement.style.setProperty('--reader-scale', fs);
+      if (localStorage.getItem('sj-trans') === 'off') document.documentElement.classList.add('no-trans');
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body data-page="read">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="打开目录">
+      <span class="menu-lines"></span>
+    </button>
+    <a class="brand" href="/shiji/">史记<span class="brand-sub">精注全译</span></a>
+    <nav class="topnav">
+      <a href="/shiji/">首页</a>
+      <a href="/shiji/toc">目录</a>
+      <form class="search-mini" action="/shiji/search" method="get" role="search">
+        <input type="search" name="q" placeholder="检索原文或译文" aria-label="检索">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <button class="icon-btn" id="trans-btn" type="button" title="显示或隐藏译文">译</button>
+      <button class="icon-btn" id="font-dec" type="button" title="减小字号">A−</button>
+      <button class="icon-btn" id="font-inc" type="button" title="增大字号">A+</button>
+      <button class="icon-btn" id="theme-btn" type="button" title="切换日间/夜间">◐</button>
+    </nav>
+  </div>
+</header>
+<aside class="drawer" id="drawer" aria-label="目录">
+    <div class="drawer-head">
+      <a class="drawer-title" href="/shiji/">史记</a>
+      <button class="icon-btn" id="drawer-close" type="button" aria-label="关闭目录">✕</button>
+    </div>
+    <div class="drawer-body">
+      <section class="toc-volume" data-ord="0">
+        <h3>导言</h3>
+        <ol>
+          <li><a href="/shiji/read/0/"><span class="toc-num"></span><span class="toc-name">司马迁的生平和著作</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="1">
+        <h3>史记（第一册）</h3>
+        <ol>
+          <li><a href="/shiji/read/1/"><span class="toc-num">第一卷</span><span class="toc-name">五帝本纪第一</span></a></li><li><a href="/shiji/read/2/"><span class="toc-num">第二卷</span><span class="toc-name">夏本纪第二</span></a></li><li><a href="/shiji/read/3/"><span class="toc-num">第三卷</span><span class="toc-name">殷本纪第三</span></a></li><li><a href="/shiji/read/4/"><span class="toc-num">第四卷</span><span class="toc-name">周本纪第四</span></a></li><li><a href="/shiji/read/5/"><span class="toc-num">第五卷</span><span class="toc-name">秦本纪第五</span></a></li><li><a href="/shiji/read/6/"><span class="toc-num">第六卷</span><span class="toc-name">秦始皇本纪第六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="2">
+        <h3>史记（第二册）</h3>
+        <ol>
+          <li><a href="/shiji/read/7/"><span class="toc-num">第七卷</span><span class="toc-name">项羽本纪第七</span></a></li><li><a href="/shiji/read/8/"><span class="toc-num">第八卷</span><span class="toc-name">高祖本纪第八</span></a></li><li><a href="/shiji/read/9/"><span class="toc-num">第九卷</span><span class="toc-name">吕太后本纪第九</span></a></li><li><a href="/shiji/read/10/"><span class="toc-num">第十卷</span><span class="toc-name">孝文本纪第十</span></a></li><li><a href="/shiji/read/11/"><span class="toc-num">第十一卷</span><span class="toc-name">孝景本纪第十一</span></a></li><li><a href="/shiji/read/12/"><span class="toc-num">第十二卷</span><span class="toc-name">孝武本纪第十二</span></a></li><li><a href="/shiji/read/13/"><span class="toc-num">第十三卷</span><span class="toc-name">吴太伯世家第一</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="3">
+        <h3>史记（第三册）</h3>
+        <ol>
+          <li><a href="/shiji/read/14/"><span class="toc-num">第十四卷</span><span class="toc-name">齐太公世家第二</span></a></li><li><a href="/shiji/read/15/"><span class="toc-num">第十五卷</span><span class="toc-name">鲁周公世家第三</span></a></li><li><a href="/shiji/read/16/"><span class="toc-num">第十六卷</span><span class="toc-name">燕召公世家第四</span></a></li><li><a href="/shiji/read/17/"><span class="toc-num">第十七卷</span><span class="toc-name">管蔡世家第五</span></a></li><li><a href="/shiji/read/18/"><span class="toc-num">第十八卷</span><span class="toc-name">陈杞世家第六</span></a></li><li><a href="/shiji/read/19/"><span class="toc-num">第十九卷</span><span class="toc-name">卫康叔世家第七</span></a></li><li><a href="/shiji/read/20/"><span class="toc-num">第二十卷</span><span class="toc-name">宋微子世家第八</span></a></li><li><a href="/shiji/read/21/"><span class="toc-num">第二十一卷</span><span class="toc-name">晋世家第九</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="4">
+        <h3>史记（第四册）</h3>
+        <ol>
+          <li><a href="/shiji/read/22/"><span class="toc-num">第二十二卷</span><span class="toc-name">楚世家第十</span></a></li><li><a href="/shiji/read/23/"><span class="toc-num">第二十三卷</span><span class="toc-name">越王句践世家第十一</span></a></li><li><a href="/shiji/read/24/"><span class="toc-num">第二十四卷</span><span class="toc-name">郑世家第十二</span></a></li><li><a href="/shiji/read/25/"><span class="toc-num">第二十五卷</span><span class="toc-name">赵世家第十三</span></a></li><li><a href="/shiji/read/26/"><span class="toc-num">第二十六卷</span><span class="toc-name">魏世家第十四</span></a></li><li><a href="/shiji/read/27/"><span class="toc-num">第二十七卷</span><span class="toc-name">韩世家第十五</span></a></li><li><a href="/shiji/read/28/"><span class="toc-num">第二十八卷</span><span class="toc-name">田敬仲完世家第十六</span></a></li>
+        </ol>
+      </section><section class="toc-volume open" data-ord="5">
+        <h3>史记（第五册）</h3>
+        <ol>
+          <li><a href="/shiji/read/29/"><span class="toc-num">第二十九卷</span><span class="toc-name">孔子世家第十七</span></a></li><li><a href="/shiji/read/30/"><span class="toc-num">第三十卷</span><span class="toc-name">陈涉世家第十八</span></a></li><li><a href="/shiji/read/31/"><span class="toc-num">第三十一卷</span><span class="toc-name">外戚世家第十九</span></a></li><li class="current"><a href="/shiji/read/32/"><span class="toc-num">第三十二卷</span><span class="toc-name">楚元王世家第二十</span></a></li><li><a href="/shiji/read/33/"><span class="toc-num">第三十三卷</span><span class="toc-name">荆燕世家第二十一</span></a></li><li><a href="/shiji/read/34/"><span class="toc-num">第三十四卷</span><span class="toc-name">齐悼惠王世家第二十二</span></a></li><li><a href="/shiji/read/35/"><span class="toc-num">第三十五卷</span><span class="toc-name">萧相国世家第二十三</span></a></li><li><a href="/shiji/read/36/"><span class="toc-num">第三十六卷</span><span class="toc-name">曹相国世家第二十四</span></a></li><li><a href="/shiji/read/37/"><span class="toc-num">第三十七卷</span><span class="toc-name">留侯世家第二十五</span></a></li><li><a href="/shiji/read/38/"><span class="toc-num">第三十八卷</span><span class="toc-name">陈丞相世家第二十六</span></a></li><li><a href="/shiji/read/39/"><span class="toc-num">第三十九卷</span><span class="toc-name">绛侯周勃世家第二十七</span></a></li><li><a href="/shiji/read/40/"><span class="toc-num">第四十卷</span><span class="toc-name">梁孝王世家第二十八</span></a></li><li><a href="/shiji/read/41/"><span class="toc-num">第四十一卷</span><span class="toc-name">五宗世家第二十九</span></a></li><li><a href="/shiji/read/42/"><span class="toc-num">第四十二卷</span><span class="toc-name">三王世家第三十</span></a></li><li><a href="/shiji/read/43/"><span class="toc-num">第四十三卷</span><span class="toc-name">伯夷列传第一</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="6">
+        <h3>史记（第六册）</h3>
+        <ol>
+          <li><a href="/shiji/read/44/"><span class="toc-num">第四十四卷</span><span class="toc-name">管晏列传第二</span></a></li><li><a href="/shiji/read/45/"><span class="toc-num">第四十五卷</span><span class="toc-name">老子韩非列传第三</span></a></li><li><a href="/shiji/read/46/"><span class="toc-num">第四十六卷</span><span class="toc-name">司马穰苴列传第四</span></a></li><li><a href="/shiji/read/47/"><span class="toc-num">第四十七卷</span><span class="toc-name">孙子吴起列传第五</span></a></li><li><a href="/shiji/read/48/"><span class="toc-num">第四十八卷</span><span class="toc-name">伍子胥列传第六</span></a></li><li><a href="/shiji/read/49/"><span class="toc-num">第四十九卷</span><span class="toc-name">仲尼弟子列传第七</span></a></li><li><a href="/shiji/read/50/"><span class="toc-num">第五十卷</span><span class="toc-name">商君列传第八</span></a></li><li><a href="/shiji/read/51/"><span class="toc-num">第五十一卷</span><span class="toc-name">苏秦列传第九</span></a></li><li><a href="/shiji/read/52/"><span class="toc-num">第五十二卷</span><span class="toc-name">张仪列传第十</span></a></li><li><a href="/shiji/read/53/"><span class="toc-num">第五十三卷</span><span class="toc-name">樗里子甘茂列传第十一</span></a></li><li><a href="/shiji/read/54/"><span class="toc-num">第五十四卷</span><span class="toc-name">穰侯列传第十二</span></a></li><li><a href="/shiji/read/55/"><span class="toc-num">第五十五卷</span><span class="toc-name">白起王翦列传第十三</span></a></li><li><a href="/shiji/read/56/"><span class="toc-num">第五十六卷</span><span class="toc-name">孟子荀卿列传第十四</span></a></li><li><a href="/shiji/read/57/"><span class="toc-num">第五十七卷</span><span class="toc-name">孟尝君列传第十五</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="7">
+        <h3>史记（第七册）</h3>
+        <ol>
+          <li><a href="/shiji/read/58/"><span class="toc-num">第五十八卷</span><span class="toc-name">平原君虞卿列传第十六</span></a></li><li><a href="/shiji/read/59/"><span class="toc-num">第五十九卷</span><span class="toc-name">魏公子列传第十七</span></a></li><li><a href="/shiji/read/60/"><span class="toc-num">第六十卷</span><span class="toc-name">春申君列传第十八</span></a></li><li><a href="/shiji/read/61/"><span class="toc-num">第六十一卷</span><span class="toc-name">范雎蔡泽列传第十九</span></a></li><li><a href="/shiji/read/62/"><span class="toc-num">第六十二卷</span><span class="toc-name">乐毅列传第二十</span></a></li><li><a href="/shiji/read/63/"><span class="toc-num">第六十三卷</span><span class="toc-name">廉颇蔺相如列传第二十一</span></a></li><li><a href="/shiji/read/64/"><span class="toc-num">第六十四卷</span><span class="toc-name">田单列传第二十二</span></a></li><li><a href="/shiji/read/65/"><span class="toc-num">第六十五卷</span><span class="toc-name">鲁仲连邹阳列传第二十三</span></a></li><li><a href="/shiji/read/66/"><span class="toc-num">第六十六卷</span><span class="toc-name">屈原贾生列传第二十四</span></a></li><li><a href="/shiji/read/67/"><span class="toc-num">第六十七卷</span><span class="toc-name">吕不韦列传第二十五</span></a></li><li><a href="/shiji/read/68/"><span class="toc-num">第六十八卷</span><span class="toc-name">刺客列传第二十六</span></a></li><li><a href="/shiji/read/69/"><span class="toc-num">第六十九卷</span><span class="toc-name">李斯列传第二十七</span></a></li><li><a href="/shiji/read/70/"><span class="toc-num">第七十卷</span><span class="toc-name">蒙恬列传第二十八</span></a></li><li><a href="/shiji/read/71/"><span class="toc-num">第七十一卷</span><span class="toc-name">张耳陈馀列传第二十九</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="8">
+        <h3>史记（第八册）</h3>
+        <ol>
+          <li><a href="/shiji/read/72/"><span class="toc-num">第七十二卷</span><span class="toc-name">魏豹彭越列传第三十</span></a></li><li><a href="/shiji/read/73/"><span class="toc-num">第七十三卷</span><span class="toc-name">黥布列传第三十一</span></a></li><li><a href="/shiji/read/74/"><span class="toc-num">第七十四卷</span><span class="toc-name">淮阴侯列传第三十二</span></a></li><li><a href="/shiji/read/75/"><span class="toc-num">第七十五卷</span><span class="toc-name">韩信卢绾列传第三十三</span></a></li><li><a href="/shiji/read/76/"><span class="toc-num">第七十六卷</span><span class="toc-name">田儋列传第三十四</span></a></li><li><a href="/shiji/read/77/"><span class="toc-num">第七十七卷</span><span class="toc-name">樊郦滕灌列传第三十五</span></a></li><li><a href="/shiji/read/78/"><span class="toc-num">第七十八卷</span><span class="toc-name">张丞相列传第三十六</span></a></li><li><a href="/shiji/read/79/"><span class="toc-num">第七十九卷</span><span class="toc-name">郦生陆贾列传第三十七</span></a></li><li><a href="/shiji/read/80/"><span class="toc-num">第八十卷</span><span class="toc-name">傅靳蒯成列传第三十八</span></a></li><li><a href="/shiji/read/81/"><span class="toc-num">第八十一卷</span><span class="toc-name">刘敬叔孙通列传第三十九</span></a></li><li><a href="/shiji/read/82/"><span class="toc-num">第八十二卷</span><span class="toc-name">季布栾布列传第四十</span></a></li><li><a href="/shiji/read/83/"><span class="toc-num">第八十三卷</span><span class="toc-name">袁盎晁错列传第四十一</span></a></li><li><a href="/shiji/read/84/"><span class="toc-num">第八十四卷</span><span class="toc-name">张释之冯唐列传第四十二</span></a></li><li><a href="/shiji/read/85/"><span class="toc-num">第八十五卷</span><span class="toc-name">万石张叔列传第四十三</span></a></li><li><a href="/shiji/read/86/"><span class="toc-num">第八十六卷</span><span class="toc-name">田叔列传第四十四</span></a></li><li><a href="/shiji/read/87/"><span class="toc-num">第八十七卷</span><span class="toc-name">扁鹊仓公列传第四十五</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="9">
+        <h3>史记（第九册）</h3>
+        <ol>
+          <li><a href="/shiji/read/88/"><span class="toc-num">第八十八卷</span><span class="toc-name">吴王濞列传第四十六</span></a></li><li><a href="/shiji/read/89/"><span class="toc-num">第八十九卷</span><span class="toc-name">魏其武安侯列传第四十七</span></a></li><li><a href="/shiji/read/90/"><span class="toc-num">第九十卷</span><span class="toc-name">韩长孺列传第四十八</span></a></li><li><a href="/shiji/read/91/"><span class="toc-num">第九十一卷</span><span class="toc-name">李将军列传第四十九</span></a></li><li><a href="/shiji/read/92/"><span class="toc-num">第九十二卷</span><span class="toc-name">匈奴列传第五十</span></a></li><li><a href="/shiji/read/93/"><span class="toc-num">第九十三卷</span><span class="toc-name">卫将军骠骑列传第五十一</span></a></li><li><a href="/shiji/read/94/"><span class="toc-num">第九十四卷</span><span class="toc-name">平津侯主父列传第五十二</span></a></li><li><a href="/shiji/read/95/"><span class="toc-num">第九十五卷</span><span class="toc-name">南越列传第五十三</span></a></li><li><a href="/shiji/read/96/"><span class="toc-num">第九十六卷</span><span class="toc-name">东越列传第五十四</span></a></li><li><a href="/shiji/read/97/"><span class="toc-num">第九十七卷</span><span class="toc-name">朝鲜列传第五十五</span></a></li><li><a href="/shiji/read/98/"><span class="toc-num">第九十八卷</span><span class="toc-name">西南夷列传第五十六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="10">
+        <h3>史记（第十册）</h3>
+        <ol>
+          <li><a href="/shiji/read/99/"><span class="toc-num">第九十九卷</span><span class="toc-name">司马相如列传第五十七</span></a></li><li><a href="/shiji/read/100/"><span class="toc-num">第一百卷</span><span class="toc-name">淮南衡山列传第五十八</span></a></li><li><a href="/shiji/read/101/"><span class="toc-num">第一百零一卷</span><span class="toc-name">循吏列传第五十九</span></a></li><li><a href="/shiji/read/102/"><span class="toc-num">第一百零二卷</span><span class="toc-name">汲郑列传第六十</span></a></li><li><a href="/shiji/read/103/"><span class="toc-num">第一百零三卷</span><span class="toc-name">儒林列传第六十一</span></a></li><li><a href="/shiji/read/104/"><span class="toc-num">第一百零四卷</span><span class="toc-name">酷吏列传第六十二</span></a></li><li><a href="/shiji/read/105/"><span class="toc-num">第一百零五卷</span><span class="toc-name">大宛列传第六十三</span></a></li><li><a href="/shiji/read/106/"><span class="toc-num">第一百零六卷</span><span class="toc-name">游侠列传第六十四</span></a></li><li><a href="/shiji/read/107/"><span class="toc-num">第一百零七卷</span><span class="toc-name">佞幸列传第六十五</span></a></li><li><a href="/shiji/read/108/"><span class="toc-num">第一百零八卷</span><span class="toc-name">滑稽列传第六十六</span></a></li><li><a href="/shiji/read/109/"><span class="toc-num">第一百零九卷</span><span class="toc-name">日者列传第六十七</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="11">
+        <h3>史记（第十一册）</h3>
+        <ol>
+          <li><a href="/shiji/read/110/"><span class="toc-num">第一百一十卷</span><span class="toc-name">龟策列传第六十八</span></a></li><li><a href="/shiji/read/111/"><span class="toc-num">第一百一十一卷</span><span class="toc-name">货殖列传第六十九</span></a></li><li><a href="/shiji/read/112/"><span class="toc-num">第一百一十二卷</span><span class="toc-name">太史公自序第七十</span></a></li><li><a href="/shiji/read/113/"><span class="toc-num">第一百一十三卷</span><span class="toc-name">礼书第一</span></a></li><li><a href="/shiji/read/114/"><span class="toc-num">第一百一十四卷</span><span class="toc-name">乐书第二</span></a></li><li><a href="/shiji/read/115/"><span class="toc-num">第一百一十五卷</span><span class="toc-name">律书第三</span></a></li><li><a href="/shiji/read/116/"><span class="toc-num">第一百一十六卷</span><span class="toc-name">历书第四</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="12">
+        <h3>史记（第十二册）</h3>
+        <ol>
+          <li><a href="/shiji/read/117/"><span class="toc-num">第一百一十七卷</span><span class="toc-name">天官书第五</span></a></li><li><a href="/shiji/read/118/"><span class="toc-num">第一百一十八卷</span><span class="toc-name">封禅书第六</span></a></li><li><a href="/shiji/read/119/"><span class="toc-num">第一百一十九卷</span><span class="toc-name">河渠书第七</span></a></li><li><a href="/shiji/read/120/"><span class="toc-num">第一百二十卷</span><span class="toc-name">平准书第八</span></a></li><li><a href="/shiji/read/121/"><span class="toc-num">第一百二十一卷</span><span class="toc-name">报任安书</span></a></li><li><a href="/shiji/read/122/"><span class="toc-num">第一百二十二卷</span><span class="toc-name">三代世表第一（表略）</span></a></li><li><a href="/shiji/read/123/"><span class="toc-num">第一百二十三卷</span><span class="toc-name">十二诸侯年表第二（表略）</span></a></li><li><a href="/shiji/read/124/"><span class="toc-num">第一百二十四卷</span><span class="toc-name">六国年表第三（表略）</span></a></li><li><a href="/shiji/read/125/"><span class="toc-num">第一百二十五卷</span><span class="toc-name">秦楚之际月表第四（表略）</span></a></li><li><a href="/shiji/read/126/"><span class="toc-num">第一百二十六卷</span><span class="toc-name">汉兴以来诸侯年表第五（表略）</span></a></li><li><a href="/shiji/read/127/"><span class="toc-num">第一百二十七卷</span><span class="toc-name">高祖功臣侯者年表第六（表略）</span></a></li><li><a href="/shiji/read/128/"><span class="toc-num">第一百二十八卷</span><span class="toc-name">惠景间侯者年表第七（表略）</span></a></li><li><a href="/shiji/read/129/"><span class="toc-num">第一百二十九卷</span><span class="toc-name">建元以来侯者年表第八（表略）</span></a></li><li><a href="/shiji/read/130/"><span class="toc-num">第一百三十卷</span><span class="toc-name">建元以来王子侯者年表第九（表略）</span></a></li><li><a href="/shiji/read/131/"><span class="toc-num">第一百三十一卷</span><span class="toc-name">汉兴以来将相名臣年表第十（表略）</span></a></li>
+        </ol>
+      </section>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+<main class="page"><article class="chapter" data-ord="32">
+  <header class="chapter-head">
+    <p class="chapter-kicker"><a href="/shiji/toc">史记（第五册）</a> · 第三十二卷</p>
+    <h1>楚元王世家第二十</h1>
+    <p class="chapter-sub">原文 · 译文对照 · 约 2 千字</p>
+  </header>
+  <section class="chapter-intro"><p>本篇虽名为《楚元王世家》，但实际上记述了西汉初年刘姓楚国和赵国的兴衰历史。楚国的始封国君是汉高祖刘邦的四弟楚元王刘交；赵国的始封国君是高祖的亲家张耳，后传子张敖。后高祖封三子刘如意为赵王，吕后专制时先后封刘友、刘恢、吕禄为赵王。文帝时封刘友子刘遂为赵王。</p></section>
+  <section class="chapter-body">
+    <div class="para" id="p1">
+  <p class="orig">楚元王刘交者，高祖之同母<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>少弟也，字游。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>楚元王刘交，是高祖的同母小弟，字游。</p></div>
+  <details class="notes" id="p1-notes"><summary>注 1</summary><ol><li data-n="1" id="p1-n1"><span class="note-n">[1]</span>同母：《汉书》作同父，言同父，即言异母。</li></ol></details>
+</div>
+<div class="para" id="p2">
+  <p class="orig">高祖兄弟四人，长兄伯，伯蚤<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>卒。始高祖微<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>时，尝辟<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>事，时时与宾客过巨嫂<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>食。嫂厌叔，叔与客来，嫂详<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>为羹尽，栎釜<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>，宾客以故去。已而视釜中尚有羹，高祖由此怨其嫂。及高祖为帝，封昆弟<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>，而伯子独不封。太上皇<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>以为言，高祖曰：“某<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>非忘封之地，为其母不长者<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>耳。”于是乃封其子信为羹颉侯<sup class="fn" data-n="12" role="button" tabindex="0" aria-label="查看第 12 条注释" title="查看注释">[12]</sup>。而王次兄仲于代<sup class="fn" data-n="13" role="button" tabindex="0" aria-label="查看第 13 条注释" title="查看注释">[13]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>高祖兄弟四人，大哥名伯，伯早就死了。当初高祖微贱的时候，曾经为了躲避难事，常常和宾客路过大嫂家去吃饭。大嫂讨厌小叔，小叔和宾客来家时，大嫂假装羹汤已吃完，用勺子刮锅，宾客因此离去。过后看锅里还有羹汤，高祖从此怨恨大嫂。等到高祖当了皇帝，分封兄弟，唯独不封大哥的儿子。太上皇为孙子说情，高祖说：“我不是忘记封他，因为他的母亲太不像长辈了。”于是，才封她的儿子信为羹颉侯。封二哥仲为代王。</p></div>
+  <details class="notes" id="p2-notes"><summary>注 12</summary><ol><li data-n="2" id="p2-n2"><span class="note-n">[2]</span>蚤：通“早”。</li><li data-n="3" id="p2-n3"><span class="note-n">[3]</span>微：卑微，低下。</li><li data-n="4" id="p2-n4"><span class="note-n">[4]</span>辟：通“避”，逃避。</li><li data-n="5" id="p2-n5"><span class="note-n">[5]</span>巨嫂：长嫂，大嫂。巨，大。</li><li data-n="6" id="p2-n6"><span class="note-n">[6]</span>详：通“佯”，假装。</li><li data-n="7" id="p2-n7"><span class="note-n">[7]</span>栎釜：刮锅边出声。釜，锅。</li><li data-n="8" id="p2-n8"><span class="note-n">[8]</span>昆弟：兄弟。</li><li data-n="9" id="p2-n9"><span class="note-n">[9]</span>太上皇：皇帝的父亲称太上皇，这里指刘邦的父亲。</li><li data-n="10" id="p2-n10"><span class="note-n">[10]</span>某：谦称。</li><li data-n="11" id="p2-n11"><span class="note-n">[11]</span>不长者：不像长辈的样子。</li><li data-n="12" id="p2-n12"><span class="note-n">[12]</span>羹颉侯：汉高祖七年封。羹颉，羹尽之意。</li><li data-n="13" id="p2-n13"><span class="note-n">[13]</span>次兄：二哥，名喜，字仲。其子刘濞，后改封吴王。代：汉封国，在今河北省境，辖云中、雁门、代三郡五十三县，其都在今河北省蔚县东北。汉高祖十一年（前196），平定陈豨叛乱，立子恒（即后来的文帝）为代王，都中都（今山西省平遥县西北）。</li></ol></details>
+</div>
+<div class="para" id="p3">
+  <p class="orig">高祖六年<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，已禽楚王韩信<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>于陈，乃以弟交为楚王，都彭城<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>。即位二十三年卒，子夷王郢<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>立。夷王四年卒，子王戊立。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>高祖六年，在陈县逮捕楚王韩信以后，就封小弟交为楚王，定都彭城。交在位二十三年去世，儿子夷王郢继位。夷王在位四年去世，儿子王戊继位。</p></div>
+  <details class="notes" id="p3-notes"><summary>注 4</summary><ol><li data-n="1" id="p3-n1"><span class="note-n">[1]</span>高祖六年：前201年。</li><li data-n="2" id="p3-n2"><span class="note-n">[2]</span>禽：通“擒”。楚王韩信：即后来淮阴侯韩信。</li><li data-n="3" id="p3-n3"><span class="note-n">[3]</span>彭城：县名。故城在今江苏省徐州市。</li><li data-n="4" id="p3-n4"><span class="note-n">[4]</span>郢：《汉书》作郢客。</li></ol></details>
+</div>
+<div class="para" id="p4">
+  <p class="orig">王戊立二十年，冬，坐为薄太后服<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>私奸，削东海郡<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。春，戊与吴王<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>合谋反，其相张尚、太傅赵夷吾谏，不听。戊杀尚、夷吾，起兵与吴西攻梁<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>，破棘壁<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>。至昌邑<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>南，与汉将周亚夫<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>战。汉绝吴、楚粮道，士卒饥，吴王走，楚王戊自杀，军遂降汉。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>王戊即位二十年，冬天，因在为薄太后服丧期间犯了私奸罪，削去东海郡封地。第二年春天，戊和吴王合谋反叛，他的相国张尚、太傅赵夷吾谏阻，不听从。戊杀了张尚、赵夷吾，起兵和吴王向西攻打梁国，攻占了棘壁。行至昌邑南边，和汉将周亚夫接战。汉军截断了吴、楚军的粮道，士兵饥饿，吴王败走，楚王戊自杀，吴、楚军就投降了汉军。</p></div>
+  <details class="notes" id="p4-notes"><summary>注 7</summary><ol><li data-n="1" id="p4-n1"><span class="note-n">[1]</span>坐：因犯……罪。薄太后：汉高祖之姬，汉文帝之母。服：服丧。</li><li data-n="2" id="p4-n2"><span class="note-n">[2]</span>东海郡：治所在今山东省郯城县北。辖境相当今山东费县、临沂、江苏省连云港市赣榆区以南，山东枣庄市、江苏邳州市以东和江苏宿迁市宿城区、灌南以北地区。</li><li data-n="3" id="p4-n3"><span class="note-n">[3]</span>吴王：刘濞，刘邦次兄刘喜之子。</li><li data-n="4" id="p4-n4"><span class="note-n">[4]</span>梁：汉封国。都城在睢阳，今河南省商丘市南。</li><li data-n="5" id="p4-n5"><span class="note-n">[5]</span>棘壁：地名。故城在今河南省永城市西北。</li><li data-n="6" id="p4-n6"><span class="note-n">[6]</span>昌邑：县名，故城在今山东省金乡县西北。</li><li data-n="7" id="p4-n7"><span class="note-n">[7]</span>周亚夫：（？—前143）西汉名将。沛县人。周勃之子。初封条侯。文帝时为河内太守，景帝时任太尉，平定吴楚七国之乱有功，迁为丞相。</li></ol></details>
+</div>
+<div class="para" id="p5">
+  <p class="orig">汉已平吴、楚，孝景帝欲以德侯<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>子续吴，以元王子礼续楚。窦太后<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>曰：“吴王，老人也，宜为宗室顺善<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>。今乃首率七国，纷乱天下，奈何续其后！”不许吴，许立楚后。是时礼为汉宗正<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>。乃拜礼为楚王，奉元王宗庙<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>，是为楚文王。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>汉军已经平定吴、楚叛乱，孝景帝想让德侯广的儿子继承吴国的王位，让元王的儿子礼继承楚国的王位。窦太后说：“吴王是老一辈人，理应为宗室效忠从善。如今，却带头率领七国叛乱，扰乱天下，为什么还要接续他的后代！”不允许立吴王的后代，只准许立楚王的后代。当时，礼是汉朝的宗正，于是封礼为楚王，供奉元王的宗庙，这就是楚文王。</p></div>
+  <details class="notes" id="p5-notes"><summary>注 5</summary><ol><li data-n="1" id="p5-n1"><span class="note-n">[1]</span>德侯：名广，代王刘仲之子、吴王濞之弟。</li><li data-n="2" id="p5-n2"><span class="note-n">[2]</span>窦太后：汉文帝的皇后，汉景帝之母。</li><li data-n="3" id="p5-n3"><span class="note-n">[3]</span>顺善：遵守法度的表率。顺，顺从，引申为“效忠”。善，慈善。引申为“行善”。</li><li data-n="4" id="p5-n4"><span class="note-n">[4]</span>宗正：官名。</li><li data-n="5" id="p5-n5"><span class="note-n">[5]</span>奉：供奉，即祭祀之意。宗庙：帝王、诸侯祭祀祖先的处所。亦作王室的代称。</li></ol></details>
+</div>
+<div class="para" id="p6">
+  <p class="orig">文王立三年卒，子安王道立。安王二十二年卒，子襄王注立。襄王立十四年卒，子王纯代立。王纯立，地节二年<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，中人<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>上书告楚王谋反，王自杀，国除，入汉为彭城郡。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>文王即位三年去世，儿子安王道继位。安王在位二十二年去世，儿子襄王注继位。襄王在位十四年去世，儿子王纯继位。王纯继位后，地节二年，宦官上书告楚王谋反，楚王自杀，国号被废除，封地收归汉朝改为彭城郡。</p></div>
+  <details class="notes" id="p6-notes"><summary>注 2</summary><ol><li data-n="1" id="p6-n1"><span class="note-n">[1]</span>地节二年：为前68年。地节为汉宣帝年号。</li><li data-n="2" id="p6-n2"><span class="note-n">[2]</span>中人：即宫人。</li></ol></details>
+</div>
+<div class="para" id="p7">
+  <p class="orig">赵王刘遂者，其父高祖中子，名友。谥曰“幽”。幽王以忧死，故为“幽”。高后王<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>吕禄于赵，一岁而高后崩。大臣诛诸吕<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>吕禄等，乃立幽王子遂为赵王。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>赵王刘遂，他父亲在高祖的儿子中排行居中，名友，谥号为“幽”。幽王因为忧伤而死，所以谥号为“幽”。高后把吕禄封在赵地为王，一年后高后去世。大臣诛杀吕禄等吕氏家族，于是立幽王的儿子遂为赵王。</p></div>
+  <details class="notes" id="p7-notes"><summary>注 2</summary><ol><li data-n="1" id="p7-n1"><span class="note-n">[1]</span>高后：即吕后，汉高祖刘邦的正后，汉惠帝之母。王：封王，使王。</li><li data-n="2" id="p7-n2"><span class="note-n">[2]</span>诸吕：吕后诸兄弟几家族子弟称诸吕。</li></ol></details>
+</div>
+<div class="para" id="p8">
+  <p class="orig">孝文帝<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>即位二年，立遂弟辟彊，取赵之河间郡<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>为河间王，是为文王。立十三年卒，子哀王福立。一年卒，无子，绝后，国除，入于汉。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>孝文帝即位二年，立遂的弟弟辟彊，割去赵国的河间郡为河间王，这就是文王。在位十三年去世，儿子哀王福继位。福一年去世，无子，绝后，国号被废除，封地收归汉朝。</p></div>
+  <details class="notes" id="p8-notes"><summary>注 2</summary><ol><li data-n="1" id="p8-n1"><span class="note-n">[1]</span>孝文帝：即汉文帝刘恒，汉王期自称“以孝治天下”，所以自惠帝以后，都在谥号上加个“孝”字。</li><li data-n="2" id="p8-n2"><span class="note-n">[2]</span>河间郡：治所在乐成（今河北省献县东南）。</li></ol></details>
+</div>
+<div class="para" id="p9">
+  <p class="orig">遂既王赵二十六年，孝景帝时坐晁错<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>以適削赵王常山之郡。吴、楚反，赵王遂与合谋起兵。其相建德、内史王悍谏。不听。遂烧杀建德、王悍，发兵屯其西界，欲待吴与俱西。北使匈奴<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>，与连和攻汉。汉使曲周<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>侯郦寄击之。赵王遂还，城守邯郸<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>，相距七月。吴楚败于梁，不能西。匈奴闻之，亦止，不肯入汉边。栾布<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>自破齐还，乃并兵引水灌赵城。赵城坏，赵王自杀，邯郸遂降。赵幽王绝后。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>遂已经为赵王二十六年，孝景帝的时候，因为犯有过失被晁错削去他的常山郡。吴、楚叛乱，赵王就和他们合谋起兵。他的相国建德、内史王悍谏阻，不听从。就烧死建德、王悍，发兵驻屯赵国的西部边界，想等待吴军一起西进。并派人到北边的匈奴，想联合匈奴进攻汉朝。汉朝派曲周侯郦寄攻击赵国。赵王遂退回来，据守邯郸，对峙七个月，吴、楚军在梁国被打败，不能西进。匈奴听到这个消息，也停止发兵，不肯进入汉朝边界。栾布从打败齐国的前线返回来，就和郦寄合兵引水灌赵国的都城。赵的都城被水泡坏，赵王自杀，邯郸于是投降。赵幽王断绝了后代。</p></div>
+  <details class="notes" id="p9-notes"><summary>注 5</summary><ol><li data-n="1" id="p9-n1"><span class="note-n">[1]</span>晁错（前200—前154）：西汉政论家。</li><li data-n="2" id="p9-n2"><span class="note-n">[2]</span>匈奴：中国古代北方民族之一。</li><li data-n="3" id="p9-n3"><span class="note-n">[3]</span>曲周：县名。故城在今河北省曲周县东北。</li><li data-n="4" id="p9-n4"><span class="note-n">[4]</span>邯郸：赵都。故城在今河北省邯郸市。</li><li data-n="5" id="p9-n5"><span class="note-n">[5]</span>栾布：西汉梁人。文帝时为燕相。</li></ol></details>
+</div>
+<div class="para" id="p10">
+  <p class="orig">太史公曰：国之将兴，必有祯祥，君子用而小人退。国之将亡，贤人隐，乱臣贵。使<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>楚王戊毋刑申公，遵其言，赵任防与先生<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>，岂有篡杀之谋，为天下僇<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>哉？贤人乎，贤人乎！非质有其内，恶能用之哉？甚矣，“安危在出令，存亡在所任”，诚哉是言也！</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>太史公说：“国家将要兴起的时候，一定有吉祥的预兆，君子被重用，小人被斥退。国家将要灭亡的时候，贤人隐退，乱臣显贵。如果楚王戊不刑罚申公，听了他的话，赵王任用防与先生，哪会有篡杀的阴谋，遭天下人杀戮呢？贤人啊！贤人啊！不是本质贤能的君王，怎能任用你们呢？太重要啦！‘国家的安危在于发出的政令，国家的存亡在于任用的大臣。’这话实在太对了。”</p></div>
+  <details class="notes" id="p10-notes"><summary>注 3</summary><ol><li data-n="1" id="p10-n1"><span class="note-n">[1]</span>使：假如。</li><li data-n="2" id="p10-n2"><span class="note-n">[2]</span>防与先生：人名。</li><li data-n="3" id="p10-n3"><span class="note-n">[3]</span>僇：通“戮”，杀戮，侮辱。此处指罪人。</li></ol></details>
+</div>
+  </section>
+  <footer class="chapter-foot">
+    <div class="pager">
+      <a class="pager-link prev" href="/shiji/read/31/"><span>上一篇</span><b>外戚世家第十九</b></a>
+      <a class="pager-link next" href="/shiji/read/33/"><span>下一篇</span><b>荆燕世家第二十一</b></a>
+    </div>
+    <a class="back-toc" href="/shiji/toc">返回全书目录</a>
+  </footer>
+</article></main>
+<footer class="site-foot">
+  <p>《史记》· 司马迁 · 精注全译</p>
+  <p class="foot-dim">原文以墨色排印，译文以小字附于每段之下，注释可展开查阅。</p>
+</footer>
+<script src="/shiji/app.js?v=9a28cc28e9.3d1746cc6d"></script>
+</body>
+</html>

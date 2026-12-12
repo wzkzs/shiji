@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陈杞世家第六 · 史记</title>
+<meta name="description" content="《史记》全本精注全译，原文与译文对照阅读。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%239b3a2a'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23fbf7ee' font-family='serif'%3E史%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/shiji/style.css?v=9a28cc28e9.3d1746cc6d">
+<script>
+  (function(){
+    try {
+      var t = localStorage.getItem('sj-theme');
+      if (t === 'night') document.documentElement.classList.add('night');
+      var fs = localStorage.getItem('sj-font');
+      if (fs) document.documentElement.style.setProperty('--reader-scale', fs);
+      if (localStorage.getItem('sj-trans') === 'off') document.documentElement.classList.add('no-trans');
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body data-page="read">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="打开目录">
+      <span class="menu-lines"></span>
+    </button>
+    <a class="brand" href="/shiji/">史记<span class="brand-sub">精注全译</span></a>
+    <nav class="topnav">
+      <a href="/shiji/">首页</a>
+      <a href="/shiji/toc">目录</a>
+      <form class="search-mini" action="/shiji/search" method="get" role="search">
+        <input type="search" name="q" placeholder="检索原文或译文" aria-label="检索">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <button class="icon-btn" id="trans-btn" type="button" title="显示或隐藏译文">译</button>
+      <button class="icon-btn" id="font-dec" type="button" title="减小字号">A−</button>
+      <button class="icon-btn" id="font-inc" type="button" title="增大字号">A+</button>
+      <button class="icon-btn" id="theme-btn" type="button" title="切换日间/夜间">◐</button>
+    </nav>
+  </div>
+</header>
+<aside class="drawer" id="drawer" aria-label="目录">
+    <div class="drawer-head">
+      <a class="drawer-title" href="/shiji/">史记</a>
+      <button class="icon-btn" id="drawer-close" type="button" aria-label="关闭目录">✕</button>
+    </div>
+    <div class="drawer-body">
+      <section class="toc-volume" data-ord="0">
+        <h3>导言</h3>
+        <ol>
+          <li><a href="/shiji/read/0/"><span class="toc-num"></span><span class="toc-name">司马迁的生平和著作</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="1">
+        <h3>史记（第一册）</h3>
+        <ol>
+          <li><a href="/shiji/read/1/"><span class="toc-num">第一卷</span><span class="toc-name">五帝本纪第一</span></a></li><li><a href="/shiji/read/2/"><span class="toc-num">第二卷</span><span class="toc-name">夏本纪第二</span></a></li><li><a href="/shiji/read/3/"><span class="toc-num">第三卷</span><span class="toc-name">殷本纪第三</span></a></li><li><a href="/shiji/read/4/"><span class="toc-num">第四卷</span><span class="toc-name">周本纪第四</span></a></li><li><a href="/shiji/read/5/"><span class="toc-num">第五卷</span><span class="toc-name">秦本纪第五</span></a></li><li><a href="/shiji/read/6/"><span class="toc-num">第六卷</span><span class="toc-name">秦始皇本纪第六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="2">
+        <h3>史记（第二册）</h3>
+        <ol>
+          <li><a href="/shiji/read/7/"><span class="toc-num">第七卷</span><span class="toc-name">项羽本纪第七</span></a></li><li><a href="/shiji/read/8/"><span class="toc-num">第八卷</span><span class="toc-name">高祖本纪第八</span></a></li><li><a href="/shiji/read/9/"><span class="toc-num">第九卷</span><span class="toc-name">吕太后本纪第九</span></a></li><li><a href="/shiji/read/10/"><span class="toc-num">第十卷</span><span class="toc-name">孝文本纪第十</span></a></li><li><a href="/shiji/read/11/"><span class="toc-num">第十一卷</span><span class="toc-name">孝景本纪第十一</span></a></li><li><a href="/shiji/read/12/"><span class="toc-num">第十二卷</span><span class="toc-name">孝武本纪第十二</span></a></li><li><a href="/shiji/read/13/"><span class="toc-num">第十三卷</span><span class="toc-name">吴太伯世家第一</span></a></li>
+        </ol>
+      </section><section class="toc-volume open" data-ord="3">
+        <h3>史记（第三册）</h3>
+        <ol>
+          <li><a href="/shiji/read/14/"><span class="toc-num">第十四卷</span><span class="toc-name">齐太公世家第二</span></a></li><li><a href="/shiji/read/15/"><span class="toc-num">第十五卷</span><span class="toc-name">鲁周公世家第三</span></a></li><li><a href="/shiji/read/16/"><span class="toc-num">第十六卷</span><span class="toc-name">燕召公世家第四</span></a></li><li><a href="/shiji/read/17/"><span class="toc-num">第十七卷</span><span class="toc-name">管蔡世家第五</span></a></li><li class="current"><a href="/shiji/read/18/"><span class="toc-num">第十八卷</span><span class="toc-name">陈杞世家第六</span></a></li><li><a href="/shiji/read/19/"><span class="toc-num">第十九卷</span><span class="toc-name">卫康叔世家第七</span></a></li><li><a href="/shiji/read/20/"><span class="toc-num">第二十卷</span><span class="toc-name">宋微子世家第八</span></a></li><li><a href="/shiji/read/21/"><span class="toc-num">第二十一卷</span><span class="toc-name">晋世家第九</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="4">
+        <h3>史记（第四册）</h3>
+        <ol>
+          <li><a href="/shiji/read/22/"><span class="toc-num">第二十二卷</span><span class="toc-name">楚世家第十</span></a></li><li><a href="/shiji/read/23/"><span class="toc-num">第二十三卷</span><span class="toc-name">越王句践世家第十一</span></a></li><li><a href="/shiji/read/24/"><span class="toc-num">第二十四卷</span><span class="toc-name">郑世家第十二</span></a></li><li><a href="/shiji/read/25/"><span class="toc-num">第二十五卷</span><span class="toc-name">赵世家第十三</span></a></li><li><a href="/shiji/read/26/"><span class="toc-num">第二十六卷</span><span class="toc-name">魏世家第十四</span></a></li><li><a href="/shiji/read/27/"><span class="toc-num">第二十七卷</span><span class="toc-name">韩世家第十五</span></a></li><li><a href="/shiji/read/28/"><span class="toc-num">第二十八卷</span><span class="toc-name">田敬仲完世家第十六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="5">
+        <h3>史记（第五册）</h3>
+        <ol>
+          <li><a href="/shiji/read/29/"><span class="toc-num">第二十九卷</span><span class="toc-name">孔子世家第十七</span></a></li><li><a href="/shiji/read/30/"><span class="toc-num">第三十卷</span><span class="toc-name">陈涉世家第十八</span></a></li><li><a href="/shiji/read/31/"><span class="toc-num">第三十一卷</span><span class="toc-name">外戚世家第十九</span></a></li><li><a href="/shiji/read/32/"><span class="toc-num">第三十二卷</span><span class="toc-name">楚元王世家第二十</span></a></li><li><a href="/shiji/read/33/"><span class="toc-num">第三十三卷</span><span class="toc-name">荆燕世家第二十一</span></a></li><li><a href="/shiji/read/34/"><span class="toc-num">第三十四卷</span><span class="toc-name">齐悼惠王世家第二十二</span></a></li><li><a href="/shiji/read/35/"><span class="toc-num">第三十五卷</span><span class="toc-name">萧相国世家第二十三</span></a></li><li><a href="/shiji/read/36/"><span class="toc-num">第三十六卷</span><span class="toc-name">曹相国世家第二十四</span></a></li><li><a href="/shiji/read/37/"><span class="toc-num">第三十七卷</span><span class="toc-name">留侯世家第二十五</span></a></li><li><a href="/shiji/read/38/"><span class="toc-num">第三十八卷</span><span class="toc-name">陈丞相世家第二十六</span></a></li><li><a href="/shiji/read/39/"><span class="toc-num">第三十九卷</span><span class="toc-name">绛侯周勃世家第二十七</span></a></li><li><a href="/shiji/read/40/"><span class="toc-num">第四十卷</span><span class="toc-name">梁孝王世家第二十八</span></a></li><li><a href="/shiji/read/41/"><span class="toc-num">第四十一卷</span><span class="toc-name">五宗世家第二十九</span></a></li><li><a href="/shiji/read/42/"><span class="toc-num">第四十二卷</span><span class="toc-name">三王世家第三十</span></a></li><li><a href="/shiji/read/43/"><span class="toc-num">第四十三卷</span><span class="toc-name">伯夷列传第一</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="6">
+        <h3>史记（第六册）</h3>
+        <ol>
+          <li><a href="/shiji/read/44/"><span class="toc-num">第四十四卷</span><span class="toc-name">管晏列传第二</span></a></li><li><a href="/shiji/read/45/"><span class="toc-num">第四十五卷</span><span class="toc-name">老子韩非列传第三</span></a></li><li><a href="/shiji/read/46/"><span class="toc-num">第四十六卷</span><span class="toc-name">司马穰苴列传第四</span></a></li><li><a href="/shiji/read/47/"><span class="toc-num">第四十七卷</span><span class="toc-name">孙子吴起列传第五</span></a></li><li><a href="/shiji/read/48/"><span class="toc-num">第四十八卷</span><span class="toc-name">伍子胥列传第六</span></a></li><li><a href="/shiji/read/49/"><span class="toc-num">第四十九卷</span><span class="toc-name">仲尼弟子列传第七</span></a></li><li><a href="/shiji/read/50/"><span class="toc-num">第五十卷</span><span class="toc-name">商君列传第八</span></a></li><li><a href="/shiji/read/51/"><span class="toc-num">第五十一卷</span><span class="toc-name">苏秦列传第九</span></a></li><li><a href="/shiji/read/52/"><span class="toc-num">第五十二卷</span><span class="toc-name">张仪列传第十</span></a></li><li><a href="/shiji/read/53/"><span class="toc-num">第五十三卷</span><span class="toc-name">樗里子甘茂列传第十一</span></a></li><li><a href="/shiji/read/54/"><span class="toc-num">第五十四卷</span><span class="toc-name">穰侯列传第十二</span></a></li><li><a href="/shiji/read/55/"><span class="toc-num">第五十五卷</span><span class="toc-name">白起王翦列传第十三</span></a></li><li><a href="/shiji/read/56/"><span class="toc-num">第五十六卷</span><span class="toc-name">孟子荀卿列传第十四</span></a></li><li><a href="/shiji/read/57/"><span class="toc-num">第五十七卷</span><span class="toc-name">孟尝君列传第十五</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="7">
+        <h3>史记（第七册）</h3>
+        <ol>
+          <li><a href="/shiji/read/58/"><span class="toc-num">第五十八卷</span><span class="toc-name">平原君虞卿列传第十六</span></a></li><li><a href="/shiji/read/59/"><span class="toc-num">第五十九卷</span><span class="toc-name">魏公子列传第十七</span></a></li><li><a href="/shiji/read/60/"><span class="toc-num">第六十卷</span><span class="toc-name">春申君列传第十八</span></a></li><li><a href="/shiji/read/61/"><span class="toc-num">第六十一卷</span><span class="toc-name">范雎蔡泽列传第十九</span></a></li><li><a href="/shiji/read/62/"><span class="toc-num">第六十二卷</span><span class="toc-name">乐毅列传第二十</span></a></li><li><a href="/shiji/read/63/"><span class="toc-num">第六十三卷</span><span class="toc-name">廉颇蔺相如列传第二十一</span></a></li><li><a href="/shiji/read/64/"><span class="toc-num">第六十四卷</span><span class="toc-name">田单列传第二十二</span></a></li><li><a href="/shiji/read/65/"><span class="toc-num">第六十五卷</span><span class="toc-name">鲁仲连邹阳列传第二十三</span></a></li><li><a href="/shiji/read/66/"><span class="toc-num">第六十六卷</span><span class="toc-name">屈原贾生列传第二十四</span></a></li><li><a href="/shiji/read/67/"><span class="toc-num">第六十七卷</span><span class="toc-name">吕不韦列传第二十五</span></a></li><li><a href="/shiji/read/68/"><span class="toc-num">第六十八卷</span><span class="toc-name">刺客列传第二十六</span></a></li><li><a href="/shiji/read/69/"><span class="toc-num">第六十九卷</span><span class="toc-name">李斯列传第二十七</span></a></li><li><a href="/shiji/read/70/"><span class="toc-num">第七十卷</span><span class="toc-name">蒙恬列传第二十八</span></a></li><li><a href="/shiji/read/71/"><span class="toc-num">第七十一卷</span><span class="toc-name">张耳陈馀列传第二十九</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="8">
+        <h3>史记（第八册）</h3>
+        <ol>
+          <li><a href="/shiji/read/72/"><span class="toc-num">第七十二卷</span><span class="toc-name">魏豹彭越列传第三十</span></a></li><li><a href="/shiji/read/73/"><span class="toc-num">第七十三卷</span><span class="toc-name">黥布列传第三十一</span></a></li><li><a href="/shiji/read/74/"><span class="toc-num">第七十四卷</span><span class="toc-name">淮阴侯列传第三十二</span></a></li><li><a href="/shiji/read/75/"><span class="toc-num">第七十五卷</span><span class="toc-name">韩信卢绾列传第三十三</span></a></li><li><a href="/shiji/read/76/"><span class="toc-num">第七十六卷</span><span class="toc-name">田儋列传第三十四</span></a></li><li><a href="/shiji/read/77/"><span class="toc-num">第七十七卷</span><span class="toc-name">樊郦滕灌列传第三十五</span></a></li><li><a href="/shiji/read/78/"><span class="toc-num">第七十八卷</span><span class="toc-name">张丞相列传第三十六</span></a></li><li><a href="/shiji/read/79/"><span class="toc-num">第七十九卷</span><span class="toc-name">郦生陆贾列传第三十七</span></a></li><li><a href="/shiji/read/80/"><span class="toc-num">第八十卷</span><span class="toc-name">傅靳蒯成列传第三十八</span></a></li><li><a href="/shiji/read/81/"><span class="toc-num">第八十一卷</span><span class="toc-name">刘敬叔孙通列传第三十九</span></a></li><li><a href="/shiji/read/82/"><span class="toc-num">第八十二卷</span><span class="toc-name">季布栾布列传第四十</span></a></li><li><a href="/shiji/read/83/"><span class="toc-num">第八十三卷</span><span class="toc-name">袁盎晁错列传第四十一</span></a></li><li><a href="/shiji/read/84/"><span class="toc-num">第八十四卷</span><span class="toc-name">张释之冯唐列传第四十二</span></a></li><li><a href="/shiji/read/85/"><span class="toc-num">第八十五卷</span><span class="toc-name">万石张叔列传第四十三</span></a></li><li><a href="/shiji/read/86/"><span class="toc-num">第八十六卷</span><span class="toc-name">田叔列传第四十四</span></a></li><li><a href="/shiji/read/87/"><span class="toc-num">第八十七卷</span><span class="toc-name">扁鹊仓公列传第四十五</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="9">
+        <h3>史记（第九册）</h3>
+        <ol>
+          <li><a href="/shiji/read/88/"><span class="toc-num">第八十八卷</span><span class="toc-name">吴王濞列传第四十六</span></a></li><li><a href="/shiji/read/89/"><span class="toc-num">第八十九卷</span><span class="toc-name">魏其武安侯列传第四十七</span></a></li><li><a href="/shiji/read/90/"><span class="toc-num">第九十卷</span><span class="toc-name">韩长孺列传第四十八</span></a></li><li><a href="/shiji/read/91/"><span class="toc-num">第九十一卷</span><span class="toc-name">李将军列传第四十九</span></a></li><li><a href="/shiji/read/92/"><span class="toc-num">第九十二卷</span><span class="toc-name">匈奴列传第五十</span></a></li><li><a href="/shiji/read/93/"><span class="toc-num">第九十三卷</span><span class="toc-name">卫将军骠骑列传第五十一</span></a></li><li><a href="/shiji/read/94/"><span class="toc-num">第九十四卷</span><span class="toc-name">平津侯主父列传第五十二</span></a></li><li><a href="/shiji/read/95/"><span class="toc-num">第九十五卷</span><span class="toc-name">南越列传第五十三</span></a></li><li><a href="/shiji/read/96/"><span class="toc-num">第九十六卷</span><span class="toc-name">东越列传第五十四</span></a></li><li><a href="/shiji/read/97/"><span class="toc-num">第九十七卷</span><span class="toc-name">朝鲜列传第五十五</span></a></li><li><a href="/shiji/read/98/"><span class="toc-num">第九十八卷</span><span class="toc-name">西南夷列传第五十六</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="10">
+        <h3>史记（第十册）</h3>
+        <ol>
+          <li><a href="/shiji/read/99/"><span class="toc-num">第九十九卷</span><span class="toc-name">司马相如列传第五十七</span></a></li><li><a href="/shiji/read/100/"><span class="toc-num">第一百卷</span><span class="toc-name">淮南衡山列传第五十八</span></a></li><li><a href="/shiji/read/101/"><span class="toc-num">第一百零一卷</span><span class="toc-name">循吏列传第五十九</span></a></li><li><a href="/shiji/read/102/"><span class="toc-num">第一百零二卷</span><span class="toc-name">汲郑列传第六十</span></a></li><li><a href="/shiji/read/103/"><span class="toc-num">第一百零三卷</span><span class="toc-name">儒林列传第六十一</span></a></li><li><a href="/shiji/read/104/"><span class="toc-num">第一百零四卷</span><span class="toc-name">酷吏列传第六十二</span></a></li><li><a href="/shiji/read/105/"><span class="toc-num">第一百零五卷</span><span class="toc-name">大宛列传第六十三</span></a></li><li><a href="/shiji/read/106/"><span class="toc-num">第一百零六卷</span><span class="toc-name">游侠列传第六十四</span></a></li><li><a href="/shiji/read/107/"><span class="toc-num">第一百零七卷</span><span class="toc-name">佞幸列传第六十五</span></a></li><li><a href="/shiji/read/108/"><span class="toc-num">第一百零八卷</span><span class="toc-name">滑稽列传第六十六</span></a></li><li><a href="/shiji/read/109/"><span class="toc-num">第一百零九卷</span><span class="toc-name">日者列传第六十七</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="11">
+        <h3>史记（第十一册）</h3>
+        <ol>
+          <li><a href="/shiji/read/110/"><span class="toc-num">第一百一十卷</span><span class="toc-name">龟策列传第六十八</span></a></li><li><a href="/shiji/read/111/"><span class="toc-num">第一百一十一卷</span><span class="toc-name">货殖列传第六十九</span></a></li><li><a href="/shiji/read/112/"><span class="toc-num">第一百一十二卷</span><span class="toc-name">太史公自序第七十</span></a></li><li><a href="/shiji/read/113/"><span class="toc-num">第一百一十三卷</span><span class="toc-name">礼书第一</span></a></li><li><a href="/shiji/read/114/"><span class="toc-num">第一百一十四卷</span><span class="toc-name">乐书第二</span></a></li><li><a href="/shiji/read/115/"><span class="toc-num">第一百一十五卷</span><span class="toc-name">律书第三</span></a></li><li><a href="/shiji/read/116/"><span class="toc-num">第一百一十六卷</span><span class="toc-name">历书第四</span></a></li>
+        </ol>
+      </section><section class="toc-volume" data-ord="12">
+        <h3>史记（第十二册）</h3>
+        <ol>
+          <li><a href="/shiji/read/117/"><span class="toc-num">第一百一十七卷</span><span class="toc-name">天官书第五</span></a></li><li><a href="/shiji/read/118/"><span class="toc-num">第一百一十八卷</span><span class="toc-name">封禅书第六</span></a></li><li><a href="/shiji/read/119/"><span class="toc-num">第一百一十九卷</span><span class="toc-name">河渠书第七</span></a></li><li><a href="/shiji/read/120/"><span class="toc-num">第一百二十卷</span><span class="toc-name">平准书第八</span></a></li><li><a href="/shiji/read/121/"><span class="toc-num">第一百二十一卷</span><span class="toc-name">报任安书</span></a></li><li><a href="/shiji/read/122/"><span class="toc-num">第一百二十二卷</span><span class="toc-name">三代世表第一（表略）</span></a></li><li><a href="/shiji/read/123/"><span class="toc-num">第一百二十三卷</span><span class="toc-name">十二诸侯年表第二（表略）</span></a></li><li><a href="/shiji/read/124/"><span class="toc-num">第一百二十四卷</span><span class="toc-name">六国年表第三（表略）</span></a></li><li><a href="/shiji/read/125/"><span class="toc-num">第一百二十五卷</span><span class="toc-name">秦楚之际月表第四（表略）</span></a></li><li><a href="/shiji/read/126/"><span class="toc-num">第一百二十六卷</span><span class="toc-name">汉兴以来诸侯年表第五（表略）</span></a></li><li><a href="/shiji/read/127/"><span class="toc-num">第一百二十七卷</span><span class="toc-name">高祖功臣侯者年表第六（表略）</span></a></li><li><a href="/shiji/read/128/"><span class="toc-num">第一百二十八卷</span><span class="toc-name">惠景间侯者年表第七（表略）</span></a></li><li><a href="/shiji/read/129/"><span class="toc-num">第一百二十九卷</span><span class="toc-name">建元以来侯者年表第八（表略）</span></a></li><li><a href="/shiji/read/130/"><span class="toc-num">第一百三十卷</span><span class="toc-name">建元以来王子侯者年表第九（表略）</span></a></li><li><a href="/shiji/read/131/"><span class="toc-num">第一百三十一卷</span><span class="toc-name">汉兴以来将相名臣年表第十（表略）</span></a></li>
+        </ol>
+      </section>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+<main class="page"><article class="chapter" data-ord="18">
+  <header class="chapter-head">
+    <p class="chapter-kicker"><a href="/shiji/toc">史记（第三册）</a> · 第十八卷</p>
+    <h1>陈杞世家第六</h1>
+    <p class="chapter-sub">原文 · 译文对照 · 约 9 千字</p>
+  </header>
+  <section class="chapter-intro"><p>本篇的主要内容，是叙述陈国历史发展的兴亡过程，同时简要记载了杞国的世系源流，篇末兼及概括简介了十一位尧舜之际著名历史人物后裔的下落。</p><p>在本篇中，太史公首先充分表现了中国史家强调对历史进行道德评价的鲜明特征。汉代史家荀悦曾指出：“立典有五志焉：一曰达道义，二曰彰法式，三曰通古今，四曰著功勋，五曰表贤能。”（《汉纪·高祖第一》）但他基本上还只是注意树立正面道德楷模，以为后人法式。实际上，中国史家总是从正反两个方面对历史进行道德评价和教育，即所谓“彰善瘅恶，以树风声”。唐代史学家刘知几在总结中国史学经验时就明确提出了这一点：“今更广三科，以增前目：一曰叙沿革，二曰明罪恶，三曰旌怪异。”（《史通·书事》）他特别强调“君臣邪僻、国家丧乱则书之”（同上），对于“干纪乱常，存灭兴亡所系，既有关时政，故不可缺书”（《史通·人物》）。司马迁正是如此。本篇并未巨细不遗、平铺直叙地记载陈国史实，而是选择最能反映陈国君臣道德品质的典型事例来叙写，以达到“其恶可以戒后”的目的。</p><p>荒淫无道，是中国古代专制社会君主极权政治的必然现象，也是导致统治阶级内讧、国家丧乱的主要原因之一。司马迁在本篇着重写了陈厉公好淫而丧生，陈灵公荒淫而失国，孔宁、仪行父因淫乱而逃亡他国，通过这些事例，太史公对统治阶级的腐朽堕落进行了深刻的揭露和无情的鞭挞。</p><p>在本篇中，还体现了太史公善于剪裁、重点突出的史家手法。例如，“杞小微，其事不足称述”；“滕、薛、驺，夏商周之间封也，小，不足齿列，弗论也”；“江、黄、胡、沈之属，不可胜数，故弗采于传云”。太史公大胆删削了与历史发展关系不大的小国事迹，避免了蓁芜不弃的缺点，从而使文章的主旨更加鲜明。</p><p>值得指出的是，由于时代发展的局限，司马迁于强调人事之际，还不能完全抛弃某种程度的天命迷信思想，所以在引用古代文献如《左传》时，对其中的一些占卜预言未加批判地移录进来，带有一定的神秘主义色彩，降低了作品的思想性，需要我们批判地去对待。</p></section>
+  <section class="chapter-body">
+    <div class="para" id="p1">
+  <p class="orig">陈胡公满<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>者，虞帝舜<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>之后也。昔舜为庶人<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>时，尧妻<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>之二女，居于妫汭<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>，其后因为氏姓<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>，姓妫氏<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>。舜已崩，传禹天下，而舜子商均<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>为封国。夏后<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>之时，或<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>失或续。至于周武王克殷纣，乃复求舜后，得妫满，封<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>之于陈，以奉帝舜祀<sup class="fn" data-n="12" role="button" tabindex="0" aria-label="查看第 12 条注释" title="查看注释">[12]</sup>，是为胡公。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>陈胡公满是虞帝舜的后代。当初，舜还是一个平民时，尧把自己的两个女儿嫁给了他，住在妫汭，他的后代就借此地名当姓氏，姓了妫氏。舜死后，把天下传给禹，舜的儿子商均是一个诸侯。夏代时，舜后人的侯位时断时续。周武王战胜殷纣以后，又寻找舜的后人，找到妫满，把他封在陈国，来供奉帝舜的岁时祭祀，就是胡公。</p></div>
+  <details class="notes" id="p1-notes"><summary>注 12</summary><ol><li data-n="1" id="p1-n1"><span class="note-n">[1]</span>陈：始建国于前11世纪。建都宛丘（故城在今河南省淮阳县），有现在河南省东部和安徽省一部分。前479年为楚所灭。胡公满：胡公，谥号。满，名。</li><li data-n="2" id="p1-n2"><span class="note-n">[2]</span>舜：古史中“五帝”之一。</li><li data-n="3" id="p1-n3"><span class="note-n">[3]</span>庶人：平民。</li><li data-n="4" id="p1-n4"><span class="note-n">[4]</span>尧：古史中“五帝”之一。陶唐氏，名放勋，史称唐尧。妻：以女嫁人。</li><li data-n="5" id="p1-n5"><span class="note-n">[5]</span>妫汭：妫水弯曲的地方，在今山西省永济市南。</li><li data-n="6" id="p1-n6"><span class="note-n">[6]</span>氏姓：氏与姓的合称。三代以前，男子称氏，女子称姓。</li><li data-n="7" id="p1-n7"><span class="note-n">[7]</span>姓妫氏：帝舜姚姓，他的后代有姓妫的。</li><li data-n="8" id="p1-n8"><span class="note-n">[8]</span>商均：舜的儿子。禹封商均于虞，其地在今河南省虞城县一带。</li><li data-n="9" id="p1-n9"><span class="note-n">[9]</span>夏后：夏朝的别称。</li><li data-n="10" id="p1-n10"><span class="note-n">[10]</span>或：有时。</li><li data-n="11" id="p1-n11"><span class="note-n">[11]</span>封：君主把土地或爵位赐给臣子。</li><li data-n="12" id="p1-n12"><span class="note-n">[12]</span>奉：承担。祀：祭祀。</li></ol></details>
+</div>
+<div class="para" id="p2">
+  <p class="orig">胡公卒<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，子申公犀侯立。申公卒，弟相公皋羊立。相公卒，立申公子突，是为孝公。孝公卒，子慎公圉戎立。慎公当周厉王<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>时。慎公卒，子幽公宁立。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>胡公死，其子申公犀侯继位。申公死，其弟相公皋羊继位。相公死，又立起申公之子突为君，就是孝公。孝公死，其子慎公圉戎继位。慎公时正当周厉王之朝。慎公死，其子幽公宁继位。</p></div>
+  <details class="notes" id="p2-notes"><summary>注 2</summary><ol><li data-n="1" id="p2-n1"><span class="note-n">[1]</span>卒：指大夫死亡及年老寿终。</li><li data-n="2" id="p2-n2"><span class="note-n">[2]</span>周厉王：姬胡。任用荣夷公执政，实行“专利”。</li></ol></details>
+</div>
+<div class="para" id="p3">
+  <p class="orig">幽公十二年，周厉王奔于彘<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>幽公二十年（前841），周厉王逃到彘地。</p></div>
+  <details class="notes" id="p3-notes"><summary>注 1</summary><ol><li data-n="1" id="p3-n1"><span class="note-n">[1]</span>彘：在现在的山西省霍县。</li></ol></details>
+</div>
+<div class="para" id="p4">
+  <p class="orig">二十三年，幽公卒，子釐公孝立。釐公六年，周宣王即位。三十六年，釐公卒，子武公灵立。武公十五年卒，子夷公说立。是岁，周幽王即位。夷公三年卒，弟平公燮立。平公七年，周幽王为犬戎所杀，周东徙。秦始列为诸侯<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>二十三年（前832），幽公死，其子釐公孝继位。釐公六年（前828），周宣王即位。三十六年（前796），釐公死，其子武公灵继位。武公十五年（前781）死，其子夷公说继位。这年，周幽王即位。夷公三年（前778）死，其弟平公燮继位。平公七年（前771），周幽王被犬戎杀死，周王朝首都东迁洛邑。秦国开始成为诸侯。</p></div>
+  <details class="notes" id="p4-notes"><summary>注 1</summary><ol><li data-n="1" id="p4-n1"><span class="note-n">[1]</span>秦：国名。嬴姓。</li></ol></details>
+</div>
+<div class="para" id="p5">
+  <p class="orig">二十三年，平公卒，子文公圉立。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>二十三年（前755），平公死，其子文公圉继位。</p></div>
+  
+</div>
+<div class="para" id="p6">
+  <p class="orig">文公元年，取蔡女<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，生子佗。十年，文公卒，长子桓公鲍立。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>文公元年（前754），娶了蔡国之女为妇，生下儿子佗。十年（前745），文公死，其长子桓公鲍继位。</p></div>
+  <details class="notes" id="p6-notes"><summary>注 1</summary><ol><li data-n="1" id="p6-n1"><span class="note-n">[1]</span>取：通“娶”。蔡女：蔡侯的女儿。</li></ol></details>
+</div>
+<div class="para" id="p7">
+  <p class="orig">桓公二十三年，鲁<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>隐公初立。二十六年，卫<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>杀其君州吁。三十三年，鲁弑其君隐公。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>桓公二十三年（前722），鲁隐公即位。二十六年（前719），卫人杀死卫君州吁。三十三年（前712），鲁人杀死鲁隐公。</p></div>
+  <details class="notes" id="p7-notes"><summary>注 2</summary><ol><li data-n="1" id="p7-n1"><span class="note-n">[1]</span>鲁：前11世纪周分封的诸侯国，姬姓。开国君主是周公旦之子伯禽，在今山东省西南部，建都曲阜（故城在今山东省曲阜市）。</li><li data-n="2" id="p7-n2"><span class="note-n">[2]</span>卫：国名。始封之君为周武王的弟弟康叔。前十一世纪，周公平定武庚的叛乱后，把原来商都周围地区和殷民七族分封给他，成为当时大国。建都朝歌（故城在今河南省淇县）。</li></ol></details>
+</div>
+<div class="para" id="p8">
+  <p class="orig">三十八年正月甲戌己丑<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，桓公鲍卒。桓公弟佗，其母蔡女，故蔡人为佗杀五父及桓公太子免而立佗，是为厉公<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>。桓公病而乱作，国人分散，故再赴<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>三十八年（前707）正月甲戌己丑，桓公鲍死。其弟佗之母是蔡国之女，因此蔡人为佗杀死五父和桓公太子免而立佗为国君，就是厉公。桓公病后国内大乱，国民离散，所以两次发来讣告。</p></div>
+  <details class="notes" id="p8-notes"><summary>注 3</summary><ol><li data-n="3" id="p8-n3"><span class="note-n">[3]</span>甲戌己丑：甲戌是正月二十一日，己丑是二月九日，从甲戌到己丑共十六天。</li><li data-n="4" id="p8-n4"><span class="note-n">[4]</span>五父：《左传》上说佗就是五父。厉公：佗在第二年八月被害，没有谥号。厉公是公子跃即利公的谥号。</li><li data-n="5" id="p8-n5"><span class="note-n">[5]</span>赴：通“讣”，报告丧期。</li></ol></details>
+</div>
+<div class="para" id="p9">
+  <p class="orig">厉公二年，生子敬仲完<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>。周太史<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>过陈，陈厉公使以《周易》<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>筮之，卦得《观》之《否》<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>：“是为观国之光<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>，利用宾于王。此其代陈有国乎！不在此，其在异国<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>。非此其身，在其子孙<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>。若在异国，必姜姓<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>。姜姓，太岳<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>之后。物莫能两大，陈衰<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>，此其昌<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>乎！”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>厉公二年（前705），生下儿子敬仲完。正值周太史经过陈国，陈厉公让他用《周易》为儿子算卦，得到的卦象是《观》卦变《否》卦，周太史说：“这叫作能看到国家的荣光，利于做天子之宾。他大概会取代陈国而自己据有国家吧？不是在陈国，大概是在别的国家吧？这事不会发生在他本人之世，大概是发生在他子孙之时吧？如发生在别国，一定是在姜姓国家。因为姜姓是太岳的后代。事物不能在两个方面都充分发展，大概要等到陈国衰亡，他的后代就要昌盛了吧？”</p></div>
+  <details class="notes" id="p9-notes"><summary>注 11</summary><ol><li data-n="1" id="p9-n1"><span class="note-n">[1]</span>敬仲完：名完，谥（或曰字）敬仲。</li><li data-n="2" id="p9-n2"><span class="note-n">[2]</span>太史：官名。西周、春秋时，太史掌管起草文书，策命诸侯、卿大夫，记载史事，编写史书，兼管国家典籍、天文历法、祭祀等。</li><li data-n="3" id="p9-n3"><span class="note-n">[3]</span>《周易》：即《易经》，儒家经典之一。</li><li data-n="4" id="p9-n4"><span class="note-n">[4]</span>《观》之《否》：《观》爻在六四，变而之《否》。《观》《否》两卦，除六四九四外，其余五爻相同，故可变通。《观》：六十四卦之一，《坤》下《巽》上。《否》：六十四卦之一，《坤》下《乾》上。</li><li data-n="5" id="p9-n5"><span class="note-n">[5]</span>“观国之光”二句：这是《观》六四爻辞。意思是说，《观》爻在六四，最接近九五至尊的位置，可以观看国家的光彩。居在至尊亲近而得到高贵的位置，就会熟习国家的礼仪，所以有利于在王庭为宾。</li><li data-n="6" id="p9-n6"><span class="note-n">[6]</span>异国：其他国家。</li><li data-n="7" id="p9-n7"><span class="note-n">[7]</span>在其子孙：《史记正义》说：“内卦为身，外卦为子孙，故知在子孙也。”</li><li data-n="8" id="p9-n8"><span class="note-n">[8]</span>必姜姓：《史记正义》说：“六四变，此爻是辛未，《观》上体《巽》；未为羊，《巽》为女，女乘羊，故为姜。姜，齐姓，故知在齐。”</li><li data-n="9" id="p9-n9"><span class="note-n">[9]</span>太岳：尧时四方部落的领袖。</li><li data-n="10" id="p9-n10"><span class="note-n">[10]</span>陈衰：指周敬王四十一年（前479），楚惠王杀陈湣（mǐn）公，灭陈。</li><li data-n="11" id="p9-n11"><span class="note-n">[11]</span>此其昌：指周敬王三十九年（前481）田常弑齐简公，为齐相，从此齐国大权归田常。</li></ol></details>
+</div>
+<div class="para" id="p10">
+  <p class="orig">厉公取蔡女，蔡女与蔡人乱<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，厉公数如<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>蔡淫。七年，厉公所杀桓公太子免之三弟，长曰跃，中<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>曰林，少曰杵臼，共令蔡人诱厉公以好女，与蔡人共杀厉公而立跃，是为利公。利公者，桓公子也。利公立五月卒，立中弟林，是为庄公。庄公七年卒，少弟杵臼立，是为宣公。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>陈厉公娶蔡国之女为妻，蔡女与蔡国一个人通奸，陈厉公也屡次去蔡国乱搞女人。七年（前200），被厉公所杀的桓公太子免的三个弟弟，大的叫跃，二的叫林，小的叫杵臼，一同让蔡人用美女引诱厉公，然后三人与蔡人一起杀掉厉公，而立跃为国君，就是利公。利公是桓公的儿子。利公即位后五个月就死了，二弟林继位，就是庄公。庄公七年（前693）死，小弟弟杵臼继位，就是宣公。</p></div>
+  <details class="notes" id="p10-notes"><summary>注 3</summary><ol><li data-n="1" id="p10-n1"><span class="note-n">[1]</span>乱：淫乱。</li><li data-n="2" id="p10-n2"><span class="note-n">[2]</span>数（shuò）：屡次。如：往，去。</li><li data-n="3" id="p10-n3"><span class="note-n">[3]</span>中（zhònɡ）：通“仲”，老二。</li></ol></details>
+</div>
+<div class="para" id="p11">
+  <p class="orig">宣公三年，楚武王<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>卒，楚始强。十七年，周惠王<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>娶陈女为后。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>宣公三年（前690），楚武王死，楚国开始强大。十七年（前676），周惠王娶陈君之女为王后。</p></div>
+  <details class="notes" id="p11-notes"><summary>注 2</summary><ol><li data-n="4" id="p11-n4"><span class="note-n">[4]</span>楚：国名。芈（mǐ）姓。始祖鬻熊。西周时立国于荆山一带，建都丹阳（故城在今湖北省秭归县东南）。周人称之为荆蛮。楚武王：熊通。前740—前690年在位。</li><li data-n="5" id="p11-n5"><span class="note-n">[5]</span>周惠王：姬阆。前676—前652年在位。</li></ol></details>
+</div>
+<div class="para" id="p12">
+  <p class="orig">二十一年，宣公后有嬖姬<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>生子款，欲立之，乃杀其太子御寇。御寇素爱厉公子完，完惧祸及己，乃奔齐。齐桓公欲使陈完为卿<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>，完曰：“羁旅<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>之臣，幸得免负檐<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>，君之惠也，不敢当高位。”桓公使为工正<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>。齐懿仲<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>欲妻陈敬仲，卜之，占<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>曰：“是谓凤皇于飞，和鸣锵锵<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>。有妫<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>之后，将育于姜<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>。五世其昌<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>，并于正卿<sup class="fn" data-n="12" role="button" tabindex="0" aria-label="查看第 12 条注释" title="查看注释">[12]</sup>。八世之后，莫之与京<sup class="fn" data-n="13" role="button" tabindex="0" aria-label="查看第 13 条注释" title="查看注释">[13]</sup>。”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>二十一年（前672），宣公后来有宠爱之姬生一子名款，宣公想立他为太子，就杀掉了原来的太子御寇。御寇一直喜欢厉公之子完，完害怕祸连自己，就逃到齐国。齐桓公想让陈完做卿，陈完说：“我作为寄居在外之臣，有幸能不做劳苦之役，就是您给我的恩惠了，我不敢担任高官。”桓公就让他做工正之官。齐懿仲想把自己的女儿嫁给陈完，先算一卦，卦辞说：“夫妻好比雄雌凤凰双双飞翔，鸣叫应和响亮清脆。妫姓的后人将在姜姓之国繁育昌盛。五代以后就将发达，地位与正卿并驾齐驱。八代以后，无人能与之相比。”</p></div>
+  <details class="notes" id="p12-notes"><summary>注 13</summary><ol><li data-n="1" id="p12-n1"><span class="note-n">[1]</span>嬖（bì）姬：宠爱的妾。</li><li data-n="2" id="p12-n2"><span class="note-n">[2]</span>卿：诸侯国的高级大臣。</li><li data-n="3" id="p12-n3"><span class="note-n">[3]</span>羁旅：寄居做客。羁，寄。旅，客。</li><li data-n="4" id="p12-n4"><span class="note-n">[4]</span>负檐（dàn）：通“负担”，指害怕陈宣公杀死自己的事。</li><li data-n="5" id="p12-n5"><span class="note-n">[5]</span>工正：主管百工的官。</li><li data-n="6" id="p12-n6"><span class="note-n">[6]</span>懿仲：齐国大夫。</li><li data-n="7" id="p12-n7"><span class="note-n">[7]</span>占：此指占卜预测的话。</li><li data-n="8" id="p12-n8"><span class="note-n">[8]</span>凤皇：通“凤凰”。古代传说中的鸟王。雄的叫凤，雌的叫皇。于：助词。锵锵：凤凰和鸣的声音，像敲击金属器物一样。</li><li data-n="9" id="p12-n9"><span class="note-n">[9]</span>有：助词。常用在名词之前。妫（ɡuī）：陈姓。</li><li data-n="10" id="p12-n10"><span class="note-n">[10]</span>姜：齐姓。</li><li data-n="11" id="p12-n11"><span class="note-n">[11]</span>五世其昌：说敬仲的五代孙会昌盛起来。</li><li data-n="12" id="p12-n12"><span class="note-n">[12]</span>并于正卿：言其后代五世与正卿并列，意即为正卿。</li><li data-n="13" id="p12-n13"><span class="note-n">[13]</span>京：高大。</li></ol></details>
+</div>
+<div class="para" id="p13">
+  <p class="orig">三十七年，齐桓公伐蔡，蔡败；南侵楚，至召陵<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，还过陈。陈大夫辕涛涂恶<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>其过陈，诈齐令出东道。东道恶<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，桓公怒，执陈辕涛涂。是岁，晋献公<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>杀其太子申生。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>三十七年（前656），齐桓公讨伐蔡国，蔡国战败。齐兵趁势侵入楚国境内，向南直至召陵，军队返齐时经过陈国。陈国大夫辕涛涂嫌齐军过境骚扰，就骗齐桓公说由东路沿海返齐更好。齐桓公明白真相后大怒，把辕涛涂抓了起来。此年，晋献公逼死自己的太子申生。</p></div>
+  <details class="notes" id="p13-notes"><summary>注 4</summary><ol><li data-n="1" id="p13-n1"><span class="note-n">[1]</span>召（shào）陵：楚邑名。在今河南省漯河市邵陵区东。也作“邵陵”。</li><li data-n="2" id="p13-n2"><span class="note-n">[2]</span>恶（wù）：憎恨。</li><li data-n="3" id="p13-n3"><span class="note-n">[3]</span>恶（è）：恶劣。</li><li data-n="4" id="p13-n4"><span class="note-n">[4]</span>晋献公：姬诡诸。前676—前651年在位。</li></ol></details>
+</div>
+<div class="para" id="p14">
+  <p class="orig">四十五年，宣公卒，子款立，是为穆公。穆公五年，齐桓公卒。十六年，晋文公败楚师于城濮<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>。是岁，穆公卒，子共公朔立。共公六年，楚太子商臣弑其父成王代立，是为穆王。十一年，秦穆公卒<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。十八年，共公卒，子灵公平国立。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>四十五年（前648），宣公死，其子款继位，就是穆公。穆公五年（前643），齐桓公死。十六年（前632），晋文公在城濮大败楚军。此年，陈穆公死，其子共公朔继位。陈共公六年（前626），楚国太子商臣杀死父亲楚成王，自立为君，就是楚穆王。十一年（前621），秦穆公死。十八年（前614），陈共公死，其子灵公平国继位。</p></div>
+  <details class="notes" id="p14-notes"><summary>注 2</summary><ol><li data-n="1" id="p14-n1"><span class="note-n">[1]</span>晋文公：姬重耳。前636—前628年在位。城濮：卫国地名。在今山东省鄄城县西南临濮集。</li><li data-n="2" id="p14-n2"><span class="note-n">[2]</span>秦穆公：嬴任好。前659—前621年在位。任用百里奚、蹇叔、由余为谋臣，击败晋国，俘晋惠公。灭梁、芮两国。后在崤（今河南省三门峡市东南）被晋军袭击，大败。转而向西发展，攻灭十二国，称霸西戎。</li></ol></details>
+</div>
+<div class="para" id="p15">
+  <p class="orig">灵公元年，楚庄王<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>即位。六年，楚伐陈。十年，陈及楚平<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>陈灵公元年（前613），楚庄王即位。六年（前608），楚国征伐陈国。十年（前604），陈国与楚国媾和。</p></div>
+  <details class="notes" id="p15-notes"><summary>注 2</summary><ol><li data-n="1" id="p15-n1"><span class="note-n">[1]</span>楚庄王：熊侣。前613—前591年在位。</li><li data-n="2" id="p15-n2"><span class="note-n">[2]</span>平：讲和。</li></ol></details>
+</div>
+<div class="para" id="p16">
+  <p class="orig">十四年，灵公与其大夫孔宁、仪行父皆通于夏姬<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，衷<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>其衣以戏于朝。泄冶<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>谏曰：“君臣淫乱，民何效焉？”灵公以告二子，二子请杀泄冶，公弗禁，遂杀泄冶。十五年，灵公与二子饮于夏氏。公戏二子曰：“徵舒似汝。”二子曰：“亦似公。”徵舒怒。灵公罢酒出，徵舒伏弩厩<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>门射杀灵公。孔宁、仪行父皆奔楚，灵公太子午奔晋。徵舒自立为陈侯。徵舒，故陈大夫也。夏姬，御叔之妻，舒之母也。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>十四年（前600），陈灵公和陈国大夫孔宁、仪行父都与夏姬通奸，而且贴身穿着夏姬的衣服在朝中嬉笑。大夫泄冶劝谏说：“国君和大臣如此淫乱，让人民如何效法？”陈灵公把此话告诉孔宁、仪行父二人，二人要求杀死泄冶，陈灵公也不禁止他们，于是二人果然杀死了泄冶。十五年（前599），陈灵公和孔宁、仪行父在夏姬家饮酒取乐。陈灵公对二人开玩笑说：“夏徵舒长得像你们。”二人反唇相讥说：“他长得也像您。”夏徵舒听了十分生气。灵公喝完酒出来，夏徵舒藏在马棚门口用箭射杀灵公。孔宁、仪行父吓得逃到楚国，灵公太子午也逃往晋国。夏徵舒自立为陈侯。夏徵舒过去是陈国大夫。夏姬是御叔之妻、夏徵舒之母。</p></div>
+  <details class="notes" id="p16-notes"><summary>注 4</summary><ol><li data-n="1" id="p16-n1"><span class="note-n">[1]</span>通：通奸。夏姬：郑穆公女，陈大夫御叔的妻子，陈大夫夏徵舒的母亲。</li><li data-n="2" id="p16-n2"><span class="note-n">[2]</span>衷：贴肉的内衣。这里作动词用，即穿着贴肉的内衣。</li><li data-n="3" id="p16-n3"><span class="note-n">[3]</span>泄冶：人名。陈国大夫。</li><li data-n="4" id="p16-n4"><span class="note-n">[4]</span>厩（jiù）：马棚。</li></ol></details>
+</div>
+<div class="para" id="p17">
+  <p class="orig">成公元年冬，楚庄王为夏徵舒杀灵公，率诸侯伐陈。谓陈曰：“无<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>惊！吾诛徵舒而已。”已诛徵舒，因县陈<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>而有之，群臣毕贺。申叔时使<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>于齐来还，独不贺。庄王问其故，对曰：“鄙语有之，‘牵牛径<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>人田，田主夺之<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>牛。径则有罪矣，夺之牛，不亦甚乎？’今王以徵舒为贼弑君，故征<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>兵诸侯，以义伐之，已而取之，以利其地，则后何以令于天下！是以不贺。”庄王曰：“善。”乃迎陈灵公太子午于晋而立之，复君陈<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>如故，是为成公。孔子读史记至楚复陈，曰：“贤哉，楚庄王！轻千乘之国而重一言<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>。”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>陈成公元年（前598）冬天，楚庄王以夏徵舒杀死陈灵公为由，带诸侯之兵讨伐陈国。并且对陈国人说：“别害怕，我只是诛杀夏徵舒而已。”可是，杀了夏徵舒之后，借势就把陈国吞并，作为楚国的一个县而占有了，楚国群臣都为此向楚庄王祝贺。这时，申叔时从齐国出使回来，独独不表示祝贺。楚庄王问他为什么这样，申叔时回答说：“俗语说得好，有人牵牛抄近路，踩坏别人庄稼地，田地主人追过来，把牛抢来归自己。抄近路踩人田确实有罪，可是因此就把他的牛夺来，不也太过分了吗？现在，大王以夏徵舒杀君为不义，因此征集诸侯军队，讨伐夏徵舒以伸张正义，可是事毕之后却占有陈国，贪图人家土地，那么今后还怎么号令天下？所以，我不祝贺。”楚庄王听后说：“讲得好！”于是，从晋国接回陈灵公的太子妫午，立为陈君，像过去一样治理陈国，就是陈成公。孔子在读历史时看到楚国恢复陈国主权一段，说：“楚庄王真可谓贤德。轻视千乘之国而看重一句有益之言。”</p></div>
+  <details class="notes" id="p17-notes"><summary>注 8</summary><ol><li data-n="1" id="p17-n1"><span class="note-n">[1]</span>无：莫，不要。</li><li data-n="2" id="p17-n2"><span class="note-n">[2]</span>县陈：改陈国为县。</li><li data-n="3" id="p17-n3"><span class="note-n">[3]</span>申叔时：楚国大夫。使：出使。</li><li data-n="4" id="p17-n4"><span class="note-n">[4]</span>径：直路。此处作动词用。</li><li data-n="5" id="p17-n5"><span class="note-n">[5]</span>之：其，他的。</li><li data-n="6" id="p17-n6"><span class="note-n">[6]</span>征：召集。</li><li data-n="7" id="p17-n7"><span class="note-n">[7]</span>君陈：做陈国的国君。</li><li data-n="8" id="p17-n8"><span class="note-n">[8]</span>一言：指申叔时说的话。</li></ol></details>
+</div>
+<div class="para" id="p18">
+  <p class="orig">八年，楚庄王卒。二十九年，陈倍<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>楚盟。三十年，楚共王伐陈。是岁，成公卒，子哀公弱立。楚以陈丧，罢兵去。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>八年（前591），楚庄王死。二十九年（前570），陈国背叛与楚国的盟约。三十年（前569），楚共王征伐陈国。此年，陈成公死，其子哀公弱继位。楚王因陈国有丧事，罢兵回国。</p></div>
+  <details class="notes" id="p18-notes"><summary>注 1</summary><ol><li data-n="1" id="p18-n1"><span class="note-n">[1]</span>倍：通“背”，背叛。</li></ol></details>
+</div>
+<div class="para" id="p19">
+  <p class="orig">哀公三年，楚围陈，复释之。二十八年，楚公子围弑其君郏敖<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>自立，为灵王。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>哀公三年（前566），楚兵包围陈国，后来又饶了陈国。二十八年（前541），楚国公子围杀死楚王郏敖自立为楚王，就是楚灵王。</p></div>
+  <details class="notes" id="p19-notes"><summary>注 1</summary><ol><li data-n="1" id="p19-n1"><span class="note-n">[1]</span>郏（jiá）敖：前544—前541年在位。</li></ol></details>
+</div>
+<div class="para" id="p20">
+  <p class="orig">三十四年，初，哀公娶郑，长姬<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>生悼太子师，少姬生偃。二嬖妾，长妾生留，少妾生胜。留有宠哀公，哀公属之其弟司徒招<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。哀公病，三月，招杀悼太子，立留为太子。哀公怒，欲诛招，招发兵围守哀公，哀公自经<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>杀。招卒<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>立留为陈君。四月，陈使使<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>赴楚。楚灵王闻陈乱，乃杀陈使者，使公子弃疾发兵伐陈，陈君留奔郑。九月，楚围陈。十一月，灭陈，使弃疾为陈公<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>三十四年（前535），原先时，陈哀公从郑国娶妻，长姬生下悼太子师，少姬生下儿子偃。哀公又有两名宠幸的妾，长妾生子名叫留，少妾生子名叫胜。哀公最宠爱留，把他托付给自己的弟弟司徒招来照顾。哀公病了以后，三月，招杀死了悼太子，把留立为太子。哀公很生气，想杀掉招，招发兵包围哀公，哀公自缢而死。最后招还是把留立为国君。四月，陈国派使节去楚国报告丧信。楚灵王闻说陈国内乱，就杀掉陈国使者，派公子弃疾举兵征伐陈国，陈君留逃往郑国。九月，楚兵围陈。十一月，灭掉陈国。命楚公子弃疾做陈公。</p></div>
+  <details class="notes" id="p20-notes"><summary>注 6</summary><ol><li data-n="1" id="p20-n1"><span class="note-n">[1]</span>姬：妇女的美称。</li><li data-n="2" id="p20-n2"><span class="note-n">[2]</span>属（zhǔ）：托付。司徒招：司徒，官名；招，人名。</li><li data-n="3" id="p20-n3"><span class="note-n">[3]</span>经：缢死，上吊。</li><li data-n="4" id="p20-n4"><span class="note-n">[4]</span>卒：终于。</li><li data-n="5" id="p20-n5"><span class="note-n">[5]</span>使使：前“使”字读shǐ，派遣；后“使”字读shì，使者。</li><li data-n="6" id="p20-n6"><span class="note-n">[6]</span>陈公：陈地的长官。</li></ol></details>
+</div>
+<div class="para" id="p21">
+  <p class="orig">招之杀悼太子也，太子之子名吴，出奔晋。晋平公问太史赵曰：“陈遂亡乎？”对曰：“陈，颛顼<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>之族。陈氏得政于齐，乃卒亡<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。自幕至于瞽瞍<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，无违命<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>。舜重之以明德<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>。至于遂<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>，世世守之。及胡公，周赐之姓<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>，使祀虞帝。且盛德之后，必百世祀。虞之世未<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>也，其在齐乎？”</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>招杀死悼太子时，悼太子的儿子吴逃到晋国。晋平公问太史赵说：“陈国这次算最终灭亡了吧？”太史赵回答说：“陈国是颛顼的后代。等陈氏在齐国得到政权之后，陈国本国才最终灭亡。陈国祖先从幕到瞽瞍，都未违背天命。加之舜的完美道德，一直到遂，世世恪守其道。等到胡公之世，周天子赐姓，命他供祀舜帝。而且具有大功德之人，应享受百代的祭祀。虞舜享祀的百代之数尚且未满，大概将会在齐国继续享祀吧？”</p></div>
+  <details class="notes" id="p21-notes"><summary>注 8</summary><ol><li data-n="1" id="p21-n1"><span class="note-n">[1]</span>颛顼（zhuān xū）：古史中“五帝”之一。陈国以虞舜为祖，舜出于颛顼，所以是“颛顼之族”。</li><li data-n="2" id="p21-n2"><span class="note-n">[2]</span>乃卒亡：这是推测之词，意谓陈氏在齐国得到政权，陈国才会最后灭亡。</li><li data-n="3" id="p21-n3"><span class="note-n">[3]</span>幕：虞舜的先人。瞽瞍：虞舜的父亲。</li><li data-n="4" id="p21-n4"><span class="note-n">[4]</span>无违命：没有违背天命以致废绝国家的人。</li><li data-n="5" id="p21-n5"><span class="note-n">[5]</span>舜重之以明德：舜以明德为重，即舜有明德，得为天子。重，重视。</li><li data-n="6" id="p21-n6"><span class="note-n">[6]</span>遂：虞舜的后人。</li><li data-n="7" id="p21-n7"><span class="note-n">[7]</span>“及胡公”二句：胡公满是虞遂的后代，事周武王，赐姓妫，续封于陈。</li><li data-n="8" id="p21-n8"><span class="note-n">[8]</span>未：没有断绝。“未”下省“绝”字。</li></ol></details>
+</div>
+<div class="para" id="p22">
+  <p class="orig">楚灵王灭陈五岁，楚公子弃疾弑灵王代立，是为平王。平王初立，欲得和诸侯，乃求故陈悼太子师之子吴，立为陈侯，是为惠公。惠公立，探续哀公卒时年而为元<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>，空籍<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>五岁矣。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>楚灵王灭陈后第五年，楚国公子弃疾杀死灵王自立为楚王，就是平王。平王刚刚即位，想友睦以得诸侯之心，就找到过去陈国悼太子师的儿子吴，立他为陈侯，就是陈惠公。惠公即位后，上溯到哀公死的那年来接续陈国纪年作为元年，空空借了五年。</p></div>
+  <details class="notes" id="p22-notes"><summary>注 2</summary><ol><li data-n="1" id="p22-n1"><span class="note-n">[1]</span>探续：追溯连接。元：元年。</li><li data-n="2" id="p22-n2"><span class="note-n">[2]</span>空籍：空出君位。</li></ol></details>
+</div>
+<div class="para" id="p23">
+  <p class="orig">十年，陈火。十五年，吴王僚使公子光伐陈，取胡、沈<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>而去。二十八年，吴王阖闾与子胥败楚入郢<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>。是年，惠公卒，子怀公柳立。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>十年（前524），陈国发生火灾。十五年（前519），吴王僚命公子光伐陈国，攻取胡、沈而归。二十八年（前506），吴王阖闾与伍子胥打败楚国攻进郢都。此年，陈惠公死，其子怀公柳继位。</p></div>
+  <details class="notes" id="p23-notes"><summary>注 2</summary><ol><li data-n="1" id="p23-n1"><span class="note-n">[1]</span>胡：国名。归姓。在今安徽省阜阳县。前495年为楚国所灭。沈：国名。姬姓。在今河南省平舆县北。</li><li data-n="2" id="p23-n2"><span class="note-n">[2]</span>郢：楚都。旧址在今湖北省江陵县东北。原郢都在今江陵县西北纪南城。</li></ol></details>
+</div>
+<div class="para" id="p24">
+  <p class="orig">怀公元年，吴破楚，在郢，召陈侯。陈侯欲往，大夫曰：“吴新得意；楚王虽亡，与陈有故，不可倍<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>。”怀公乃以疾谢<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>吴。四年，吴复召怀公。怀公恐，如吴。吴怒其前不往，留之，因卒吴。陈乃立怀公之子越，是为湣公。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>怀公元年（前505），吴王攻破楚国后，驻扎郢都，召见陈怀公。怀公想要前去，陈国大夫说：“吴王最近志得意满，可是楚王虽然逃走，但与陈国是旧交，不能背叛陈、楚之交。”怀公就以身体有病为借口推辞了会见。四年（前502），吴王又召见怀公，怀公害怕，只得前往吴国。吴王生气上次陈怀公不来，扣留了他，终于死在吴国。陈国于是立怀公之子越为君，就是湣公。</p></div>
+  <details class="notes" id="p24-notes"><summary>注 2</summary><ol><li data-n="1" id="p24-n1"><span class="note-n">[1]</span>倍：通“背”，背离。</li><li data-n="2" id="p24-n2"><span class="note-n">[2]</span>谢：推辞。</li></ol></details>
+</div>
+<div class="para" id="p25">
+  <p class="orig">湣公六年，孔子适<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>陈。吴王夫差<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>伐陈，取三邑而去。十三年，吴复来伐陈，陈告急楚，楚昭王<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>来救，军于城父<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>，吴师去。是年，楚昭王卒于城父。时孔子在陈。十五年，宋灭曹<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>。十六年，吴王夫差伐齐，败之艾陵<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>，使人召陈侯。陈侯恐，如吴。楚伐陈。二十一年，齐田常<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>弑其君简公。二十三年，楚之白公胜<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>杀令君子西、子綦，袭惠王。叶公<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>攻败白公，白公自杀。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>湣公六年（前496），孔子至陈国。吴王夫差征伐陈国，攻取三城而归。十三年（前489），吴国又来征伐陈国，陈国向楚国告急求救，楚昭王带兵来援救，驻军城父，吴军撤兵。此年，楚昭王死在城父。当时，孔子仍在陈国。十五年（前487），宋国灭掉曹国。十六年（前486），吴王夫差北伐齐国，在艾陵大败齐兵，又派人召见陈侯。陈湣公害怕，前往吴国。楚国因此征伐陈国。二十一年（前481），齐国大夫田常杀死齐简公。二十三年（前479），楚国的白公胜杀死令尹子西、子綦，袭击楚惠王。楚国叶公击败白公，白公自杀。</p></div>
+  <details class="notes" id="p25-notes"><summary>注 9</summary><ol><li data-n="1" id="p25-n1"><span class="note-n">[1]</span>适：往，去到。</li><li data-n="2" id="p25-n2"><span class="note-n">[2]</span>吴王夫差：吴王阖闾的儿子。前495—前473年在位。</li><li data-n="3" id="p25-n3"><span class="note-n">[3]</span>楚昭王：熊珍。前515—前482年在位。</li><li data-n="4" id="p25-n4"><span class="note-n">[4]</span>城父：楚邑名。旧城在今安徽省亳州市。</li><li data-n="5" id="p25-n5"><span class="note-n">[5]</span>宋：前11世纪周公平定武庚后，把商的旧都周围地区分封给商纣的庶兄微子启，建都商丘（故城在今河南省商丘市南）。曹：前11世纪周分封的诸侯国。姬姓。始封的君主为周武王弟振铎。</li><li data-n="6" id="p25-n6"><span class="note-n">[6]</span>艾陵：齐地名。在今山东泰安县东南。一说在莱芜市东北。</li><li data-n="7" id="p25-n7"><span class="note-n">[7]</span>田常：一名恒。齐国大臣。陈完的后代，据说是第八世孙。</li><li data-n="8" id="p25-n8"><span class="note-n">[8]</span>白公胜：熊胜。楚平王之孙，曾任曹大夫，号白公。</li><li data-n="9" id="p25-n9"><span class="note-n">[9]</span>叶（旧读shè）公：沈诸梁，时任叶邑大夫。叶：楚邑名。故城在今河南叶县南。</li></ol></details>
+</div>
+<div class="para" id="p26">
+  <p class="orig">二十四年，楚惠王复国，以兵北伐，杀陈湣公，遂灭陈而有之。是岁，孔子卒。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>二十四年（前478），楚惠王复国，举兵北伐，杀死陈湣公，于是灭掉陈国占为楚有。此年，孔子去世。</p></div>
+  
+</div>
+<div class="para" id="p27">
+  <p class="orig">杞<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>东楼公者，夏后禹之后苗裔<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>也。殷时或封或绝。周武王克殷纣，求禹之后，得东楼公，封之于杞<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>，以奉夏后氏祀。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>杞国东楼公，是夏代大禹的后代子孙。商朝时其封国时断时续。周武王战胜殷纣之后，寻找禹的后代。找到东楼公，封他在杞，以供奉夏后氏的祭祀。</p></div>
+  <details class="notes" id="p27-notes"><summary>注 3</summary><ol><li data-n="1" id="p27-n1"><span class="note-n">[1]</span>杞（qǐ）：姒姓。始建国于前11世纪，在今河南省东部。</li><li data-n="2" id="p27-n2"><span class="note-n">[2]</span>夏后禹：本部落名。禹为夏后氏部落首领，因称夏后禹。苗裔：后代子孙。</li><li data-n="3" id="p27-n3"><span class="note-n">[3]</span>杞：在今河南省杞县。</li></ol></details>
+</div>
+<div class="para" id="p28">
+  <p class="orig">东楼公生西楼公，西楼公生题公，题公生谋娶公。谋娶公当周厉王时。谋娶公生武公。武公立四十七年卒，子靖公立。靖公二十三年卒，子共公立。共公八年卒，子德公立。德公十八年卒，弟桓公姑容立。桓公十七年卒，子孝公匄<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>立。孝公十七年卒，弟文公益姑立。文公十四年卒，弟平公郁立。平公十八年卒，子悼公成立。悼公十二年卒，子隐公乞立。七月，隐公弟遂弑隐公自立，是为釐公。釐公十九年卒，子湣公维立。湣公十五年，楚惠王灭陈。十六年，湣公弟阏路弑湣公代立，是为哀公。哀公立十年卒，湣公子敕立，是为出公。出公十二年卒，子简公春立。立一年，楚惠王之四十四年，灭杞。杞后陈亡三十四年。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>东楼公生子西楼公，西楼公生子题公，题公生子谋娶公。谋娶公正值周厉王时代。谋娶公生子武公。武公即位后四十七年死，其子靖公二十三年死，其子共公继位。共公八年死，其子德公继位。德公十八年死，其弟桓公姑容继位。桓公十七年（前567）死，其子孝公丐继位。孝公十七年（前550）死，其子文公益姑继位。文公十四年（前536）死，其弟平公郁继位。平公十八年（前518）死，其子悼公成继位。悼公十二年（前506）死，其子隐公乞继位。七月，隐公之弟遂杀隐公自立为君，就是釐公。釐公十九年（前487）死，其子湣公维继位。湣公十五年，楚惠王灭掉陈国。十六年，湣公之弟阏路杀湣公自立为君，就是哀公。哀公即位十年死，湣公之子敕继位，就是出公。出公十二年死，其子简公春继位。即位一年，即楚惠王之四十四年（前454），楚灭掉杞国。比陈国晚灭亡三十四年。</p></div>
+  <details class="notes" id="p28-notes"><summary>注 1</summary><ol><li data-n="1" id="p28-n1"><span class="note-n">[1]</span>匄：“丐”的异体字。</li></ol></details>
+</div>
+<div class="para" id="p29">
+  <p class="orig">杞小微，其事不足称述。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>杞国弱小，它的事迹不值得记载。</p></div>
+  
+</div>
+<div class="para" id="p30">
+  <p class="orig">舜之后，周武王封之陈，至楚惠王灭之，有世家言。禹之后，周武王封之杞，楚惠王灭之，有世家言。契<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>之后为殷，殷有本纪言。殷破，周封其后于宋，齐湣王<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>灭之，有世家言。后稷<sup class="fn" data-n="3" role="button" tabindex="0" aria-label="查看第 3 条注释" title="查看注释">[3]</sup>之后为周，秦昭王<sup class="fn" data-n="4" role="button" tabindex="0" aria-label="查看第 4 条注释" title="查看注释">[4]</sup>灭之，有本纪言。皋陶<sup class="fn" data-n="5" role="button" tabindex="0" aria-label="查看第 5 条注释" title="查看注释">[5]</sup>之后，或封英、六<sup class="fn" data-n="6" role="button" tabindex="0" aria-label="查看第 6 条注释" title="查看注释">[6]</sup>，楚穆王<sup class="fn" data-n="7" role="button" tabindex="0" aria-label="查看第 7 条注释" title="查看注释">[7]</sup>灭之，无谱<sup class="fn" data-n="8" role="button" tabindex="0" aria-label="查看第 8 条注释" title="查看注释">[8]</sup>。伯夷<sup class="fn" data-n="9" role="button" tabindex="0" aria-label="查看第 9 条注释" title="查看注释">[9]</sup>之后，至周武王复封于齐，曰太公望<sup class="fn" data-n="10" role="button" tabindex="0" aria-label="查看第 10 条注释" title="查看注释">[10]</sup>，陈氏<sup class="fn" data-n="11" role="button" tabindex="0" aria-label="查看第 11 条注释" title="查看注释">[11]</sup>灭之，有世家言。伯翳之后<sup class="fn" data-n="12" role="button" tabindex="0" aria-label="查看第 12 条注释" title="查看注释">[12]</sup>，至周平王时封为秦，项羽<sup class="fn" data-n="13" role="button" tabindex="0" aria-label="查看第 13 条注释" title="查看注释">[13]</sup>灭之，有本纪言。垂、益、夔、龙<sup class="fn" data-n="14" role="button" tabindex="0" aria-label="查看第 14 条注释" title="查看注释">[14]</sup>，其后不知所封，不见也。右十一人者，皆唐虞之际名<sup class="fn" data-n="15" role="button" tabindex="0" aria-label="查看第 15 条注释" title="查看注释">[15]</sup>有功德臣也；其五人之后皆至帝王<sup class="fn" data-n="16" role="button" tabindex="0" aria-label="查看第 16 条注释" title="查看注释">[16]</sup>，余乃为显诸侯。滕、薛、驺<sup class="fn" data-n="17" role="button" tabindex="0" aria-label="查看第 17 条注释" title="查看注释">[17]</sup>，夏、殷、周之间封也，小，不足齿列，弗论也。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>舜的后代，周武王封于陈，到楚惠王时被灭掉，有《世家》记载。禹的后代，周武王封于杞，楚惠王灭掉它，有《世家》记载。契的后代是殷商王族，有《本纪》记载。殷朝灭亡后，周朝封其后代于宋，齐湣王灭掉宋，有《世家》记载。后稷的后代是周朝王族，秦昭王灭掉周，有《本纪》记载。皋陶的后代，有的被封在英、六之地，楚穆王灭掉它们，没有谱牒记载。伯夷的后代，在周武王时又被封于齐，叫作太公望，陈氏灭了它，有《世家》记载。垂、益、夔、龙，他们的后代不知封于何地，没有听说过他们。以上十一个人，都是尧、舜时著名的功德之臣；其中五人的后代都当过帝王，其余的则是著名诸侯。滕、薛、驺，是夏、商、周三代时所封之国，很小，不足挂齿，就不论列了。</p></div>
+  <details class="notes" id="p30-notes"><summary>注 17</summary><ol><li data-n="1" id="p30-n1"><span class="note-n">[1]</span>契（xiè）：相传为商的始祖，帝喾的儿子。</li><li data-n="2" id="p30-n2"><span class="note-n">[2]</span>齐湣王：田地。约前301—前284年在位。</li><li data-n="3" id="p30-n3"><span class="note-n">[3]</span>后稷：古代周族的始祖，名弃。曾在尧舜时做农官，教人民耕种。</li><li data-n="4" id="p30-n4"><span class="note-n">[4]</span>秦昭王：嬴稷。前306—前251年在位。</li><li data-n="5" id="p30-n5"><span class="note-n">[5]</span>皋陶（ɡāo yáo）：相传为东夷族的领袖，偃姓。曾被舜任为掌管刑法的官。</li><li data-n="6" id="p30-n6"><span class="note-n">[6]</span>英、六：二国名。或作蓼、六。偃姓。皋陶的后代。其地在今安徽省一带。前622年为楚国所灭。</li><li data-n="7" id="p30-n7"><span class="note-n">[7]</span>楚穆王：熊商臣。前625—前614年在位。</li><li data-n="8" id="p30-n8"><span class="note-n">[8]</span>谱：记述帝王诸侯世系的史书。</li><li data-n="9" id="p30-n9"><span class="note-n">[9]</span>伯夷：尧舜时代的贤臣。曾任秩宗（掌宗庙祭祀）。不是商、周之际的伯夷。</li><li data-n="10" id="p30-n10"><span class="note-n">[10]</span>太公望：即吕尚，为前11世纪周所分封的齐国的开国之君。</li><li data-n="11" id="p30-n11"><span class="note-n">[11]</span>陈氏：即田氏，指田和。</li><li data-n="12" id="p30-n12"><span class="note-n">[12]</span>伯翳：即伯益。古代嬴姓各族的祖先，相传善于畜牧和狩猎，被舜任为虞（主管山泽之官）。</li><li data-n="13" id="p30-n13"><span class="note-n">[13]</span>项羽：项籍，字羽。下相（故城在今江苏省宿迁市西南）人。</li><li data-n="14" id="p30-n14"><span class="note-n">[14]</span>垂、益、夔、龙：垂，尧舜时代的贤臣，曾任共工（掌百工之官）。益，即伯翳，前已言，此为衍文。夔，尧舜时代的贤臣，曾任典乐（掌管对卿大夫以上的子弟的教育）。龙，尧舜时代的贤臣，曾任纳言（掌喉舌议论之官）。</li><li data-n="15" id="p30-n15"><span class="note-n">[15]</span>名：称为。</li><li data-n="16" id="p30-n16"><span class="note-n">[16]</span>按舜、禹本身为帝王，稷、契、翳都是后代为帝王。</li><li data-n="17" id="p30-n17"><span class="note-n">[17]</span>滕：姬姓。在今山东省滕州市西南。薛：任姓。在现在的山东省滕州市南。驺：也作邹、邾。曹姓。都城在今山东省邹县。</li></ol></details>
+</div>
+<div class="para" id="p31">
+  <p class="orig">周武王时，侯伯尚千余人。及幽、厉之后，诸侯力攻相并。江、黄、胡、沈<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>之属，不可胜数，故弗采著于传云。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>周武王时，封侯封伯的还有一千多人。等到周幽王周厉王以后，诸侯以力相攻互相吞并。江、黄、胡、沈之类的小国，数不胜数，因此就不采录于史传之中。</p></div>
+  <details class="notes" id="p31-notes"><summary>注 1</summary><ol><li data-n="1" id="p31-n1"><span class="note-n">[1]</span>江、黄、胡、沈：江、黄二国都是嬴姓。江，在今河南省息县西南。黄，在今河南省潢川县西。</li></ol></details>
+</div>
+<div class="para" id="p32">
+  <p class="orig">太史公曰：舜之德可谓至矣！禅位于夏，而后世血食<sup class="fn" data-n="1" role="button" tabindex="0" aria-label="查看第 1 条注释" title="查看注释">[1]</sup>者历三代。及楚灭陈，而田常得政于齐，卒为建国，百世不绝，苗裔兹兹<sup class="fn" data-n="2" role="button" tabindex="0" aria-label="查看第 2 条注释" title="查看注释">[2]</sup>，有土者不乏焉。至禹，于周则杞，微甚，不足数也。楚惠王灭杞，其后越王句践兴。</p>
+  <div class="trans"><span class="trans-mark" aria-hidden="true">译</span><p>太史公曰：“舜的道德可谓达到极点了！让位给夏，而以后经历夏商周三代仍享受祭祀。楚国灭掉陈国之后，田常又取得了齐国政权，终于还是一个封国，百代不绝，后代子孙著盛，被封赐土地的人很多。至于禹，在周时其后代就是杞国之君，很弱小，不值得一说。楚惠王灭掉杞以后，禹的后代越王句践就振兴起来。”</p></div>
+  <details class="notes" id="p32-notes"><summary>注 2</summary><ol><li data-n="1" id="p32-n1"><span class="note-n">[1]</span>血食：享受祭祀。</li><li data-n="2" id="p32-n2"><span class="note-n">[2]</span>兹兹：蕃多。</li></ol></details>
+</div>
+  </section>
+  <footer class="chapter-foot">
+    <div class="pager">
+      <a class="pager-link prev" href="/shiji/read/17/"><span>上一篇</span><b>管蔡世家第五</b></a>
+      <a class="pager-link next" href="/shiji/read/19/"><span>下一篇</span><b>卫康叔世家第七</b></a>
+    </div>
+    <a class="back-toc" href="/shiji/toc">返回全书目录</a>
+  </footer>
+</article></main>
+<footer class="site-foot">
+  <p>《史记》· 司马迁 · 精注全译</p>
+  <p class="foot-dim">原文以墨色排印，译文以小字附于每段之下，注释可展开查阅。</p>
+</footer>
+<script src="/shiji/app.js?v=9a28cc28e9.3d1746cc6d"></script>
+</body>
+</html>
